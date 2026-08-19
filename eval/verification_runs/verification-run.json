@@ -1,0 +1,23 @@
+[
+  {
+    "model": "verification-run",
+    "strategy": "zero_shot",
+    "n": 30,
+    "spec_adherence": 0.9333333333333333,
+    "robustness": 0.7
+  },
+  {
+    "model": "verification-run",
+    "strategy": "few_shot",
+    "n": 30,
+    "spec_adherence": 1.0,
+    "robustness": 0.7666666666666667
+  },
+  {
+    "model": "verification-run",
+    "strategy": "structured_v2",
+    "n": 30,
+    "spec_adherence": 0.9333333333333333,
+    "robustness": 0.7
+  }
+]
