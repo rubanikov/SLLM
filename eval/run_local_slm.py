@@ -25,13 +25,19 @@ ROOT = HERE.parent
 sys.path.insert(0, str(ROOT))
 from mlflow_tracking import find_run_id, init_tracking  # noqa: E402
 
-# huggingface_hub only reads HF_TOKEN / HUGGING_FACE_HUB_TOKEN natively; map our
-# .env's HUGGINGFACE_API_KEY onto HF_TOKEN so authenticated downloads work.
-if not os.environ.get("HF_TOKEN"):
+def ensure_hf_token() -> None:
+    """huggingface_hub only reads HF_TOKEN / HUGGING_FACE_HUB_TOKEN natively;
+    map our .env's HUGGINGFACE_API_KEY onto HF_TOKEN so authenticated
+    downloads/uploads work without every caller re-implementing this."""
+    if os.environ.get("HF_TOKEN"):
+        return
     file_env = dotenv_values(ROOT / ".env")
     token = os.environ.get("HUGGINGFACE_API_KEY") or file_env.get("HUGGINGFACE_API_KEY")
     if token:
         os.environ["HF_TOKEN"] = token
+
+
+ensure_hf_token()
 
 
 def load_model(repo_id: str, adapter_path: str | None = None):
