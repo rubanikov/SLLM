@@ -1,0 +1,50 @@
+[
+  {
+    "model": "base-vs-tuned-ours15",
+    "variant": "base",
+    "strategy": "zero_shot",
+    "n": 15,
+    "spec_adherence": 0.8666666666666667,
+    "robustness": 0.4666666666666667
+  },
+  {
+    "model": "base-vs-tuned-ours15",
+    "variant": "base",
+    "strategy": "few_shot",
+    "n": 15,
+    "spec_adherence": 1.0,
+    "robustness": 0.6
+  },
+  {
+    "model": "base-vs-tuned-ours15",
+    "variant": "base",
+    "strategy": "structured_v2",
+    "n": 15,
+    "spec_adherence": 0.9333333333333333,
+    "robustness": 0.5333333333333333
+  },
+  {
+    "model": "base-vs-tuned-ours15",
+    "variant": "tuned",
+    "strategy": "zero_shot",
+    "n": 15,
+    "spec_adherence": 0.8666666666666667,
+    "robustness": 0.6
+  },
+  {
+    "model": "base-vs-tuned-ours15",
+    "variant": "tuned",
+    "strategy": "few_shot",
+    "n": 15,
+    "spec_adherence": 1.0,
+    "robustness": 0.6666666666666666
+  },
+  {
+    "model": "base-vs-tuned-ours15",
+    "variant": "tuned",
+    "strategy": "structured_v2",
+    "n": 15,
+    "spec_adherence": 0.9333333333333333,
+    "robustness": 0.6
+  }
+]
