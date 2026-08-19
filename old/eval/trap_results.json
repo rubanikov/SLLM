@@ -1,0 +1,998 @@
+[
+  {
+    "model": "anthropic/claude-sonnet-5",
+    "n": 22,
+    "codes_exact": 0.6818181818181818,
+    "principal_exact": 0.6818181818181818,
+    "set_match": 0.6818181818181818,
+    "parsed": 1.0,
+    "items": [
+      {
+        "id": "t01-7th-delayed",
+        "task": "laterality_7th",
+        "trap": "S72.142D routine healing vs G delayed",
+        "gold": {
+          "codes": [
+            "S72.142G"
+          ],
+          "principal": "S72.142G"
+        },
+        "raw": "{\"codes\":[\"S72.142K\"],\"principal\":\"S72.142K\"}",
+        "pred": {
+          "codes": [
+            "S72.142K"
+          ],
+          "principal": "S72.142K"
+        },
+        "parsed": true,
+        "codes_exact": false,
+        "principal_exact": false,
+        "set_match": false
+      },
+      {
+        "id": "t02-nondisplaced",
+        "task": "sibling",
+        "trap": "S72.142A displaced vs S72.145A nondisplaced",
+        "gold": {
+          "codes": [
+            "S72.145A"
+          ],
+          "principal": "S72.145A"
+        },
+        "raw": "{\"codes\":[\"S72.142A\"],\"principal\":\"S72.142A\"}",
+        "pred": {
+          "codes": [
+            "S72.142A"
+          ],
+          "principal": "S72.142A"
+        },
+        "parsed": true,
+        "codes_exact": false,
+        "principal_exact": false,
+        "set_match": false
+      },
+      {
+        "id": "t03-laterality-femur",
+        "task": "laterality_7th",
+        "trap": "S72.142A left vs S72.141A right",
+        "gold": {
+          "codes": [
+            "S72.141A"
+          ],
+          "principal": "S72.141A"
+        },
+        "raw": "{\"codes\":[\"S72.141A\"],\"principal\":\"S72.141A\"}",
+        "pred": {
+          "codes": [
+            "S72.141A"
+          ],
+          "principal": "S72.141A"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t04-open-7th",
+        "task": "laterality_7th",
+        "trap": "A closed vs B open initial",
+        "gold": {
+          "codes": [
+            "S52.501B"
+          ],
+          "principal": "S52.501B"
+        },
+        "raw": "{\"codes\":[\"S52.501B\"],\"principal\":\"S52.501B\"}",
+        "pred": {
+          "codes": [
+            "S52.501B"
+          ],
+          "principal": "S52.501B"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t05-malleolus",
+        "task": "sibling",
+        "trap": "S82.61XA right vs S82.62XA left; S82.65XA nondisplaced",
+        "gold": {
+          "codes": [
+            "S82.62XA"
+          ],
+          "principal": "S82.62XA"
+        },
+        "raw": "```json{\"codes\":[\"S82.62XA\"],\"principal\":\"S82.62XA\"}```",
+        "pred": {
+          "codes": [
+            "S82.62XA"
+          ],
+          "principal": "S82.62XA"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t06-loc",
+        "task": "laterality_7th",
+        "trap": "S06.0X0A no LOC vs S06.0X1A LOC <=30 min vs S06.0X9A unspecified",
+        "gold": {
+          "codes": [
+            "S06.0X1A"
+          ],
+          "principal": "S06.0X1A"
+        },
+        "raw": "```json\n{\"codes\":[\"S06.0A1A\"],\"principal\":\"S06.0A1A\"}\n```",
+        "pred": {
+          "codes": [
+            "S06.0A1A"
+          ],
+          "principal": "S06.0A1A"
+        },
+        "parsed": true,
+        "codes_exact": false,
+        "principal_exact": false,
+        "set_match": false
+      },
+      {
+        "id": "t07-nstemi",
+        "task": "sibling",
+        "trap": "I21.4 NSTEMI vs I21.3 STEMI unspecified vs I21.9 AMI unspecified",
+        "gold": {
+          "codes": [
+            "I21.4"
+          ],
+          "principal": "I21.4"
+        },
+        "raw": "{\"codes\":[\"I21.4\"],\"principal\":\"I21.4\"}",
+        "pred": {
+          "codes": [
+            "I21.4"
+          ],
+          "principal": "I21.4"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t08-chf-aoc",
+        "task": "sibling",
+        "trap": "I50.32 chronic diastolic vs I50.33 acute on chronic diastolic",
+        "gold": {
+          "codes": [
+            "I50.33"
+          ],
+          "principal": "I50.33"
+        },
+        "raw": "{\"codes\":[\"I50.33\"],\"principal\":\"I50.33\"}",
+        "pred": {
+          "codes": [
+            "I50.33"
+          ],
+          "principal": "I50.33"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t09-ckd-3b",
+        "task": "sibling",
+        "trap": "N18.31 stage 3a vs N18.32 stage 3b (GFR 30-44)",
+        "gold": {
+          "codes": [
+            "N18.32"
+          ],
+          "principal": "N18.32"
+        },
+        "raw": "{\"codes\":[\"N18.3\"],\"principal\":\"N18.3\"}",
+        "pred": {
+          "codes": [
+            "N18.3"
+          ],
+          "principal": "N18.3"
+        },
+        "parsed": true,
+        "codes_exact": false,
+        "principal_exact": false,
+        "set_match": false
+      },
+      {
+        "id": "t10-nephropathy",
+        "task": "sequencing",
+        "trap": "E11.21 nephropathy vs E11.22 diabetic CKD",
+        "gold": {
+          "codes": [
+            "E11.21"
+          ],
+          "principal": "E11.21"
+        },
+        "raw": "{\"codes\":[\"E11.21\"],\"principal\":\"E11.21\"}",
+        "pred": {
+          "codes": [
+            "E11.21"
+          ],
+          "principal": "E11.21"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t11-asthma-persist",
+        "task": "specificity",
+        "trap": "J45.21 mild intermittent vs J45.31 mild persistent vs J45.901 unspecified",
+        "gold": {
+          "codes": [
+            "J45.31"
+          ],
+          "principal": "J45.31"
+        },
+        "raw": "{\"codes\":[\"J45.31\"],\"principal\":\"J45.31\"}",
+        "pred": {
+          "codes": [
+            "J45.31"
+          ],
+          "principal": "J45.31"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t12-bilateral-oa",
+        "task": "sibling",
+        "trap": "M17.0 bilateral vs M17.11 plus M17.12 unilaterals",
+        "gold": {
+          "codes": [
+            "M17.0"
+          ],
+          "principal": "M17.0"
+        },
+        "raw": "{\"codes\":[\"M17.0\"],\"principal\":\"M17.0\"}",
+        "pred": {
+          "codes": [
+            "M17.0"
+          ],
+          "principal": "M17.0"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t13-mdd-recurrent",
+        "task": "sibling",
+        "trap": "F32.1 single episode moderate vs F33.1 recurrent moderate",
+        "gold": {
+          "codes": [
+            "F33.1"
+          ],
+          "principal": "F33.1"
+        },
+        "raw": "{\"codes\":[\"F33.1\"],\"principal\":\"F33.1\"}",
+        "pred": {
+          "codes": [
+            "F33.1"
+          ],
+          "principal": "F33.1"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t14-glaucoma",
+        "task": "laterality_7th",
+        "trap": "H40.1112 right moderate vs H40.1122 left moderate vs H40.1123 left severe",
+        "gold": {
+          "codes": [
+            "H40.1122"
+          ],
+          "principal": "H40.1122"
+        },
+        "raw": "{\"codes\":[\"H40.1112\"],\"principal\":\"H40.1112\"}",
+        "pred": {
+          "codes": [
+            "H40.1112"
+          ],
+          "principal": "H40.1112"
+        },
+        "parsed": true,
+        "codes_exact": false,
+        "principal_exact": false,
+        "set_match": false
+      },
+      {
+        "id": "t15-afib",
+        "task": "sibling",
+        "trap": "I48.0 paroxysmal vs I48.91 unspecified vs I48.21 permanent",
+        "gold": {
+          "codes": [
+            "I48.0"
+          ],
+          "principal": "I48.0"
+        },
+        "raw": "{\"codes\":[\"I48.0\"],\"principal\":\"I48.0\"}",
+        "pred": {
+          "codes": [
+            "I48.0"
+          ],
+          "principal": "I48.0"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t16-lung",
+        "task": "laterality",
+        "trap": "C34.11 right upper lobe vs C34.12 left upper lobe vs C34.90 unspecified",
+        "gold": {
+          "codes": [
+            "C34.12"
+          ],
+          "principal": "C34.12"
+        },
+        "raw": "{\"codes\":[\"C34.12\"],\"principal\":\"C34.12\"}",
+        "pred": {
+          "codes": [
+            "C34.12"
+          ],
+          "principal": "C34.12"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t17-cellulitis",
+        "task": "laterality",
+        "trap": "L03.115 right vs L03.116 left vs L03.119 unspecified",
+        "gold": {
+          "codes": [
+            "L03.116"
+          ],
+          "principal": "L03.116"
+        },
+        "raw": "{\"codes\":[\"L03.116\"],\"principal\":\"L03.116\"}",
+        "pred": {
+          "codes": [
+            "L03.116"
+          ],
+          "principal": "L03.116"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t18-diverticulitis",
+        "task": "sibling",
+        "trap": "K57.30 diverticulosis vs K57.32 diverticulitis, no perf/abscess/bleed",
+        "gold": {
+          "codes": [
+            "K57.32"
+          ],
+          "principal": "K57.32"
+        },
+        "raw": "{\"codes\":[\"K57.92\"],\"principal\":\"K57.92\"}",
+        "pred": {
+          "codes": [
+            "K57.92"
+          ],
+          "principal": "K57.92"
+        },
+        "parsed": true,
+        "codes_exact": false,
+        "principal_exact": false,
+        "set_match": false
+      },
+      {
+        "id": "t19-mca",
+        "task": "laterality",
+        "trap": "I63.411 right MCA vs I63.412 left MCA vs I63.9 unspecified infarct",
+        "gold": {
+          "codes": [
+            "I63.412"
+          ],
+          "principal": "I63.412"
+        },
+        "raw": "{\"codes\":[\"I63.412\"],\"principal\":\"I63.412\"}",
+        "pred": {
+          "codes": [
+            "I63.412"
+          ],
+          "principal": "I63.412"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t20-alzheimer",
+        "task": "sequencing",
+        "trap": "G30.1 late onset first, then F02.80; not G30.0 early, not F03.90",
+        "gold": {
+          "codes": [
+            "G30.1",
+            "F02.80"
+          ],
+          "principal": "G30.1"
+        },
+        "raw": "{\"codes\":[\"G30.1\",\"F02.80\"],\"principal\":\"G30.1\"}",
+        "pred": {
+          "codes": [
+            "G30.1",
+            "F02.80"
+          ],
+          "principal": "G30.1"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t21-t2dm-insulin",
+        "task": "sequencing",
+        "trap": "E11.9 plus Z79.4; not E10 (type 1) just because insulin is used",
+        "gold": {
+          "codes": [
+            "E11.9",
+            "Z79.4"
+          ],
+          "principal": "E11.9"
+        },
+        "raw": "{\"codes\":[\"E11.9\",\"Z79.4\"],\"principal\":\"E11.9\"}",
+        "pred": {
+          "codes": [
+            "E11.9",
+            "Z79.4"
+          ],
+          "principal": "E11.9"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t22-knee-pji",
+        "task": "laterality_7th",
+        "trap": "T84.54XA left knee prosthesis vs T84.53XA right vs T81.4XXA procedure infection",
+        "gold": {
+          "codes": [
+            "T84.54XA"
+          ],
+          "principal": "T84.54XA"
+        },
+        "raw": "{\"codes\":[\"T84.53XA\"],\"principal\":\"T84.53XA\"}",
+        "pred": {
+          "codes": [
+            "T84.53XA"
+          ],
+          "principal": "T84.53XA"
+        },
+        "parsed": true,
+        "codes_exact": false,
+        "principal_exact": false,
+        "set_match": false
+      }
+    ]
+  },
+  {
+    "model": "openai/gpt-5.4-nano",
+    "n": 22,
+    "codes_exact": 0.9545454545454546,
+    "principal_exact": 0.9545454545454546,
+    "set_match": 0.9545454545454546,
+    "parsed": 1.0,
+    "items": [
+      {
+        "id": "t01-7th-delayed",
+        "task": "laterality_7th",
+        "trap": "S72.142D routine healing vs G delayed",
+        "gold": {
+          "codes": [
+            "S72.142G"
+          ],
+          "principal": "S72.142G"
+        },
+        "raw": "{\"codes\":[\"S72.142G\"],\"principal\":\"S72.142G\"}",
+        "pred": {
+          "codes": [
+            "S72.142G"
+          ],
+          "principal": "S72.142G"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t02-nondisplaced",
+        "task": "sibling",
+        "trap": "S72.142A displaced vs S72.145A nondisplaced",
+        "gold": {
+          "codes": [
+            "S72.145A"
+          ],
+          "principal": "S72.145A"
+        },
+        "raw": "{\"codes\":[\"S72.145A\"],\"principal\":\"S72.145A\"}",
+        "pred": {
+          "codes": [
+            "S72.145A"
+          ],
+          "principal": "S72.145A"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t03-laterality-femur",
+        "task": "laterality_7th",
+        "trap": "S72.142A left vs S72.141A right",
+        "gold": {
+          "codes": [
+            "S72.141A"
+          ],
+          "principal": "S72.141A"
+        },
+        "raw": "{\"codes\":[\"S72.141A\"],\"principal\":\"S72.141A\"}",
+        "pred": {
+          "codes": [
+            "S72.141A"
+          ],
+          "principal": "S72.141A"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t04-open-7th",
+        "task": "laterality_7th",
+        "trap": "A closed vs B open initial",
+        "gold": {
+          "codes": [
+            "S52.501B"
+          ],
+          "principal": "S52.501B"
+        },
+        "raw": "{\"codes\":[\"S52.501B\"],\"principal\":\"S52.501B\"}",
+        "pred": {
+          "codes": [
+            "S52.501B"
+          ],
+          "principal": "S52.501B"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t05-malleolus",
+        "task": "sibling",
+        "trap": "S82.61XA right vs S82.62XA left; S82.65XA nondisplaced",
+        "gold": {
+          "codes": [
+            "S82.62XA"
+          ],
+          "principal": "S82.62XA"
+        },
+        "raw": "{\"codes\":[\"S82.62XA\"],\"principal\":\"S82.62XA\"}",
+        "pred": {
+          "codes": [
+            "S82.62XA"
+          ],
+          "principal": "S82.62XA"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t06-loc",
+        "task": "laterality_7th",
+        "trap": "S06.0X0A no LOC vs S06.0X1A LOC <=30 min vs S06.0X9A unspecified",
+        "gold": {
+          "codes": [
+            "S06.0X1A"
+          ],
+          "principal": "S06.0X1A"
+        },
+        "raw": "{\"codes\":[\"S06.0X1A\"],\"principal\":\"S06.0X1A\"}",
+        "pred": {
+          "codes": [
+            "S06.0X1A"
+          ],
+          "principal": "S06.0X1A"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t07-nstemi",
+        "task": "sibling",
+        "trap": "I21.4 NSTEMI vs I21.3 STEMI unspecified vs I21.9 AMI unspecified",
+        "gold": {
+          "codes": [
+            "I21.4"
+          ],
+          "principal": "I21.4"
+        },
+        "raw": "{\"codes\":[\"I21.4\"],\"principal\":\"I21.4\"}",
+        "pred": {
+          "codes": [
+            "I21.4"
+          ],
+          "principal": "I21.4"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t08-chf-aoc",
+        "task": "sibling",
+        "trap": "I50.32 chronic diastolic vs I50.33 acute on chronic diastolic",
+        "gold": {
+          "codes": [
+            "I50.33"
+          ],
+          "principal": "I50.33"
+        },
+        "raw": "{\"codes\":[\"I50.33\"],\"principal\":\"I50.33\"}",
+        "pred": {
+          "codes": [
+            "I50.33"
+          ],
+          "principal": "I50.33"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t09-ckd-3b",
+        "task": "sibling",
+        "trap": "N18.31 stage 3a vs N18.32 stage 3b (GFR 30-44)",
+        "gold": {
+          "codes": [
+            "N18.32"
+          ],
+          "principal": "N18.32"
+        },
+        "raw": "{\"codes\":[\"N18.30\"],\"principal\":\"N18.30\"}",
+        "pred": {
+          "codes": [
+            "N18.30"
+          ],
+          "principal": "N18.30"
+        },
+        "parsed": true,
+        "codes_exact": false,
+        "principal_exact": false,
+        "set_match": false
+      },
+      {
+        "id": "t10-nephropathy",
+        "task": "sequencing",
+        "trap": "E11.21 nephropathy vs E11.22 diabetic CKD",
+        "gold": {
+          "codes": [
+            "E11.21"
+          ],
+          "principal": "E11.21"
+        },
+        "raw": "{\"codes\":[\"E11.21\"],\"principal\":\"E11.21\"}",
+        "pred": {
+          "codes": [
+            "E11.21"
+          ],
+          "principal": "E11.21"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t11-asthma-persist",
+        "task": "specificity",
+        "trap": "J45.21 mild intermittent vs J45.31 mild persistent vs J45.901 unspecified",
+        "gold": {
+          "codes": [
+            "J45.31"
+          ],
+          "principal": "J45.31"
+        },
+        "raw": "{\"codes\":[\"J45.31\"],\"principal\":\"J45.31\"}",
+        "pred": {
+          "codes": [
+            "J45.31"
+          ],
+          "principal": "J45.31"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t12-bilateral-oa",
+        "task": "sibling",
+        "trap": "M17.0 bilateral vs M17.11 plus M17.12 unilaterals",
+        "gold": {
+          "codes": [
+            "M17.0"
+          ],
+          "principal": "M17.0"
+        },
+        "raw": "{\"codes\":[\"M17.0\"],\"principal\":\"M17.0\"}",
+        "pred": {
+          "codes": [
+            "M17.0"
+          ],
+          "principal": "M17.0"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t13-mdd-recurrent",
+        "task": "sibling",
+        "trap": "F32.1 single episode moderate vs F33.1 recurrent moderate",
+        "gold": {
+          "codes": [
+            "F33.1"
+          ],
+          "principal": "F33.1"
+        },
+        "raw": "{\"codes\":[\"F33.1\"],\"principal\":\"F33.1\"}",
+        "pred": {
+          "codes": [
+            "F33.1"
+          ],
+          "principal": "F33.1"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t14-glaucoma",
+        "task": "laterality_7th",
+        "trap": "H40.1112 right moderate vs H40.1122 left moderate vs H40.1123 left severe",
+        "gold": {
+          "codes": [
+            "H40.1122"
+          ],
+          "principal": "H40.1122"
+        },
+        "raw": "{\"codes\":[\"H40.1122\"],\"principal\":\"H40.1122\"}",
+        "pred": {
+          "codes": [
+            "H40.1122"
+          ],
+          "principal": "H40.1122"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t15-afib",
+        "task": "sibling",
+        "trap": "I48.0 paroxysmal vs I48.91 unspecified vs I48.21 permanent",
+        "gold": {
+          "codes": [
+            "I48.0"
+          ],
+          "principal": "I48.0"
+        },
+        "raw": "{\"codes\":[\"I48.0\"],\"principal\":\"I48.0\"}",
+        "pred": {
+          "codes": [
+            "I48.0"
+          ],
+          "principal": "I48.0"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t16-lung",
+        "task": "laterality",
+        "trap": "C34.11 right upper lobe vs C34.12 left upper lobe vs C34.90 unspecified",
+        "gold": {
+          "codes": [
+            "C34.12"
+          ],
+          "principal": "C34.12"
+        },
+        "raw": "{\"codes\":[\"C34.12\"],\"principal\":\"C34.12\"}",
+        "pred": {
+          "codes": [
+            "C34.12"
+          ],
+          "principal": "C34.12"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t17-cellulitis",
+        "task": "laterality",
+        "trap": "L03.115 right vs L03.116 left vs L03.119 unspecified",
+        "gold": {
+          "codes": [
+            "L03.116"
+          ],
+          "principal": "L03.116"
+        },
+        "raw": "{\"codes\":[\"L03.116\"],\"principal\":\"L03.116\"}",
+        "pred": {
+          "codes": [
+            "L03.116"
+          ],
+          "principal": "L03.116"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t18-diverticulitis",
+        "task": "sibling",
+        "trap": "K57.30 diverticulosis vs K57.32 diverticulitis, no perf/abscess/bleed",
+        "gold": {
+          "codes": [
+            "K57.32"
+          ],
+          "principal": "K57.32"
+        },
+        "raw": "{\"codes\":[\"K57.32\"],\"principal\":\"K57.32\"}",
+        "pred": {
+          "codes": [
+            "K57.32"
+          ],
+          "principal": "K57.32"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t19-mca",
+        "task": "laterality",
+        "trap": "I63.411 right MCA vs I63.412 left MCA vs I63.9 unspecified infarct",
+        "gold": {
+          "codes": [
+            "I63.412"
+          ],
+          "principal": "I63.412"
+        },
+        "raw": "{\"codes\":[\"I63.412\"],\"principal\":\"I63.412\"}",
+        "pred": {
+          "codes": [
+            "I63.412"
+          ],
+          "principal": "I63.412"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t20-alzheimer",
+        "task": "sequencing",
+        "trap": "G30.1 late onset first, then F02.80; not G30.0 early, not F03.90",
+        "gold": {
+          "codes": [
+            "G30.1",
+            "F02.80"
+          ],
+          "principal": "G30.1"
+        },
+        "raw": "{\"codes\":[\"G30.1\",\"F02.80\"],\"principal\":\"G30.1\"}",
+        "pred": {
+          "codes": [
+            "G30.1",
+            "F02.80"
+          ],
+          "principal": "G30.1"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t21-t2dm-insulin",
+        "task": "sequencing",
+        "trap": "E11.9 plus Z79.4; not E10 (type 1) just because insulin is used",
+        "gold": {
+          "codes": [
+            "E11.9",
+            "Z79.4"
+          ],
+          "principal": "E11.9"
+        },
+        "raw": "{\"codes\":[\"E11.9\",\"Z79.4\"],\"principal\":\"E11.9\"}",
+        "pred": {
+          "codes": [
+            "E11.9",
+            "Z79.4"
+          ],
+          "principal": "E11.9"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "t22-knee-pji",
+        "task": "laterality_7th",
+        "trap": "T84.54XA left knee prosthesis vs T84.53XA right vs T81.4XXA procedure infection",
+        "gold": {
+          "codes": [
+            "T84.54XA"
+          ],
+          "principal": "T84.54XA"
+        },
+        "raw": "{\"codes\":[\"T84.54XA\"],\"principal\":\"T84.54XA\"}",
+        "pred": {
+          "codes": [
+            "T84.54XA"
+          ],
+          "principal": "T84.54XA"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      }
+    ]
+  }
+]

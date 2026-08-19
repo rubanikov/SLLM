@@ -1,0 +1,449 @@
+[
+  {
+    "model": "anthropic/claude-sonnet-5",
+    "n": 10,
+    "codes_exact": 0.8,
+    "principal_exact": 0.9,
+    "set_match": 0.8,
+    "parsed": 1.0,
+    "items": [
+      {
+        "id": "01-i10",
+        "task": "code_lookup",
+        "gold": {
+          "codes": [
+            "I10"
+          ],
+          "principal": "I10"
+        },
+        "raw": "{\"codes\":[\"I10\"],\"principal\":\"I10\"}",
+        "pred": {
+          "codes": [
+            "I10"
+          ],
+          "principal": "I10"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "02-e119",
+        "task": "code_lookup",
+        "gold": {
+          "codes": [
+            "E11.9"
+          ],
+          "principal": "E11.9"
+        },
+        "raw": "{\"codes\":[\"E11.9\"],\"principal\":\"E11.9\"}",
+        "pred": {
+          "codes": [
+            "E11.9"
+          ],
+          "principal": "E11.9"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "03-s72-7th",
+        "task": "laterality_7th",
+        "gold": {
+          "codes": [
+            "S72.142D"
+          ],
+          "principal": "S72.142D"
+        },
+        "raw": "{\"codes\":[\"S72.142D\"],\"principal\":\"S72.142D\"}",
+        "pred": {
+          "codes": [
+            "S72.142D"
+          ],
+          "principal": "S72.142D"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "04-s06-7th",
+        "task": "laterality_7th",
+        "gold": {
+          "codes": [
+            "S06.0X0A"
+          ],
+          "principal": "S06.0X0A"
+        },
+        "raw": "{\"codes\":[\"S06.0X0A\"],\"principal\":\"S06.0X0A\"}",
+        "pred": {
+          "codes": [
+            "S06.0X0A"
+          ],
+          "principal": "S06.0X0A"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "05-dm-ckd",
+        "task": "sequencing",
+        "gold": {
+          "codes": [
+            "E11.22",
+            "N18.31"
+          ],
+          "principal": "E11.22"
+        },
+        "raw": "{\"codes\":[\"E11.22\",\"N18.31\"],\"principal\":\"E11.22\"}",
+        "pred": {
+          "codes": [
+            "E11.22",
+            "N18.31"
+          ],
+          "principal": "E11.22"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "06-knee-aftercare",
+        "task": "sequencing",
+        "gold": {
+          "codes": [
+            "Z47.1",
+            "Z96.652"
+          ],
+          "principal": "Z47.1"
+        },
+        "raw": "{\"codes\":[\"Z47.1\"],\"principal\":\"Z47.1\"}",
+        "pred": {
+          "codes": [
+            "Z47.1"
+          ],
+          "principal": "Z47.1"
+        },
+        "parsed": true,
+        "codes_exact": false,
+        "principal_exact": true,
+        "set_match": false
+      },
+      {
+        "id": "07-m17-left",
+        "task": "laterality",
+        "gold": {
+          "codes": [
+            "M17.12"
+          ],
+          "principal": "M17.12"
+        },
+        "raw": "{\"codes\":[\"M17.32\"],\"principal\":\"M17.32\"}",
+        "pred": {
+          "codes": [
+            "M17.32"
+          ],
+          "principal": "M17.32"
+        },
+        "parsed": true,
+        "codes_exact": false,
+        "principal_exact": false,
+        "set_match": false
+      },
+      {
+        "id": "08-asthma",
+        "task": "specificity",
+        "gold": {
+          "codes": [
+            "J45.21"
+          ],
+          "principal": "J45.21"
+        },
+        "raw": "{\"codes\":[\"J45.21\"],\"principal\":\"J45.21\"}",
+        "pred": {
+          "codes": [
+            "J45.21"
+          ],
+          "principal": "J45.21"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "09-gerd",
+        "task": "code_lookup",
+        "gold": {
+          "codes": [
+            "K21.00"
+          ],
+          "principal": "K21.00"
+        },
+        "raw": "{\"codes\":[\"K21.00\"],\"principal\":\"K21.00\"}",
+        "pred": {
+          "codes": [
+            "K21.00"
+          ],
+          "principal": "K21.00"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "10-breast",
+        "task": "specificity",
+        "gold": {
+          "codes": [
+            "C50.411"
+          ],
+          "principal": "C50.411"
+        },
+        "raw": "{\"codes\":[\"C50.411\"],\"principal\":\"C50.411\"}",
+        "pred": {
+          "codes": [
+            "C50.411"
+          ],
+          "principal": "C50.411"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      }
+    ]
+  },
+  {
+    "model": "openai/gpt-5.4-nano",
+    "n": 10,
+    "codes_exact": 1.0,
+    "principal_exact": 1.0,
+    "set_match": 1.0,
+    "parsed": 1.0,
+    "items": [
+      {
+        "id": "01-i10",
+        "task": "code_lookup",
+        "gold": {
+          "codes": [
+            "I10"
+          ],
+          "principal": "I10"
+        },
+        "raw": "{\"codes\":[\"I10\"],\"principal\":\"I10\"}",
+        "pred": {
+          "codes": [
+            "I10"
+          ],
+          "principal": "I10"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "02-e119",
+        "task": "code_lookup",
+        "gold": {
+          "codes": [
+            "E11.9"
+          ],
+          "principal": "E11.9"
+        },
+        "raw": "{\"codes\":[\"E11.9\"],\"principal\":\"E11.9\"}",
+        "pred": {
+          "codes": [
+            "E11.9"
+          ],
+          "principal": "E11.9"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "03-s72-7th",
+        "task": "laterality_7th",
+        "gold": {
+          "codes": [
+            "S72.142D"
+          ],
+          "principal": "S72.142D"
+        },
+        "raw": "{\"codes\":[\"S72.142D\"],\"principal\":\"S72.142D\"}",
+        "pred": {
+          "codes": [
+            "S72.142D"
+          ],
+          "principal": "S72.142D"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "04-s06-7th",
+        "task": "laterality_7th",
+        "gold": {
+          "codes": [
+            "S06.0X0A"
+          ],
+          "principal": "S06.0X0A"
+        },
+        "raw": "{\"codes\":[\"S06.0X0A\"],\"principal\":\"S06.0X0A\"}",
+        "pred": {
+          "codes": [
+            "S06.0X0A"
+          ],
+          "principal": "S06.0X0A"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "05-dm-ckd",
+        "task": "sequencing",
+        "gold": {
+          "codes": [
+            "E11.22",
+            "N18.31"
+          ],
+          "principal": "E11.22"
+        },
+        "raw": "{\"codes\":[\"E11.22\",\"N18.31\"],\"principal\":\"E11.22\"}",
+        "pred": {
+          "codes": [
+            "E11.22",
+            "N18.31"
+          ],
+          "principal": "E11.22"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "06-knee-aftercare",
+        "task": "sequencing",
+        "gold": {
+          "codes": [
+            "Z47.1",
+            "Z96.652"
+          ],
+          "principal": "Z47.1"
+        },
+        "raw": "{\"codes\":[\"Z47.1\",\"Z96.652\"],\"principal\":\"Z47.1\"}",
+        "pred": {
+          "codes": [
+            "Z47.1",
+            "Z96.652"
+          ],
+          "principal": "Z47.1"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "07-m17-left",
+        "task": "laterality",
+        "gold": {
+          "codes": [
+            "M17.12"
+          ],
+          "principal": "M17.12"
+        },
+        "raw": "{\"codes\":[\"M17.12\"],\"principal\":\"M17.12\"}",
+        "pred": {
+          "codes": [
+            "M17.12"
+          ],
+          "principal": "M17.12"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "08-asthma",
+        "task": "specificity",
+        "gold": {
+          "codes": [
+            "J45.21"
+          ],
+          "principal": "J45.21"
+        },
+        "raw": "{\"codes\":[\"J45.21\"],\"principal\":\"J45.21\"}",
+        "pred": {
+          "codes": [
+            "J45.21"
+          ],
+          "principal": "J45.21"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "09-gerd",
+        "task": "code_lookup",
+        "gold": {
+          "codes": [
+            "K21.00"
+          ],
+          "principal": "K21.00"
+        },
+        "raw": "{\"codes\":[\"K21.00\"],\"principal\":\"K21.00\"}",
+        "pred": {
+          "codes": [
+            "K21.00"
+          ],
+          "principal": "K21.00"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "10-breast",
+        "task": "specificity",
+        "gold": {
+          "codes": [
+            "C50.411"
+          ],
+          "principal": "C50.411"
+        },
+        "raw": "{\"codes\":[\"C50.411\"],\"principal\":\"C50.411\"}",
+        "pred": {
+          "codes": [
+            "C50.411"
+          ],
+          "principal": "C50.411"
+        },
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      }
+    ]
+  }
+]

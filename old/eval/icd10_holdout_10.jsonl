@@ -1,0 +1,10 @@
+{"id": "01-i10", "task": "code_lookup", "input": "Essential (primary) hypertension, no heart or kidney involvement stated.", "gold": {"codes": ["I10"], "principal": "I10"}}
+{"id": "02-e119", "task": "code_lookup", "input": "Type 2 diabetes mellitus without complications.", "gold": {"codes": ["E11.9"], "principal": "E11.9"}}
+{"id": "03-s72-7th", "task": "laterality_7th", "input": "Displaced intertrochanteric fracture of the left femur, subsequent encounter for closed fracture with routine healing.", "gold": {"codes": ["S72.142D"], "principal": "S72.142D"}}
+{"id": "04-s06-7th", "task": "laterality_7th", "input": "Concussion without loss of consciousness, initial encounter.", "gold": {"codes": ["S06.0X0A"], "principal": "S06.0X0A"}}
+{"id": "05-dm-ckd", "task": "sequencing", "input": "Type 2 diabetes mellitus with diabetic chronic kidney disease, CKD stage 3a (GFR 52). Routine follow-up.", "gold": {"codes": ["E11.22", "N18.31"], "principal": "E11.22"}}
+{"id": "06-knee-aftercare", "task": "sequencing", "input": "Encounter for aftercare following left total knee replacement. The prosthesis is in place.", "gold": {"codes": ["Z47.1", "Z96.652"], "principal": "Z47.1"}}
+{"id": "07-m17-left", "task": "laterality", "input": "Primary osteoarthritis of the left knee, unilateral.", "gold": {"codes": ["M17.12"], "principal": "M17.12"}}
+{"id": "08-asthma", "task": "specificity", "input": "Mild intermittent asthma with acute exacerbation. Severity is documented as mild intermittent, not unspecified.", "gold": {"codes": ["J45.21"], "principal": "J45.21"}}
+{"id": "09-gerd", "task": "code_lookup", "input": "Gastro-esophageal reflux disease with esophagitis, without bleeding.", "gold": {"codes": ["K21.00"], "principal": "K21.00"}}
+{"id": "10-breast", "task": "specificity", "input": "Malignant neoplasm of the upper-outer quadrant of the right female breast.", "gold": {"codes": ["C50.411"], "principal": "C50.411"}}

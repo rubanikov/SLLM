@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="luxury">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ICD-10-CM Specialist SLM — Plan</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.5.19/daisyui.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.5.19/themes.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.2.4/dist/index.global.js"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    :where(.grid, .flex) > * { min-width: 0; }
+    :where(p, h1, h2, h3, h4, h5, h6, li, dd, blockquote, figcaption, td, th, .badge, .label) {
+      overflow-wrap: anywhere;
+    }
+    :where(img, svg, video, canvas, iframe) { max-width: 100%; height: auto; }
+    .mermaid { overflow: auto; }
+    code, kbd, samp { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body class="bg-base-100 text-base-content min-h-screen">
+  <header class="navbar bg-base-200 border-b border-base-content/10 px-4 lg:px-8">
+    <div class="navbar-start min-w-0">
+      <span class="text-sm uppercase tracking-[0.2em] text-primary">WK06 SLLM</span>
+    </div>
+    <div class="navbar-end">
+      <span class="badge badge-primary badge-outline">Decision: ICD-10-CM only</span>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-4 py-10 lg:px-8 lg:py-14 space-y-16">
+    <section class="space-y-4">
+      <p class="text-primary font-semibold tracking-wide uppercase text-sm">Technical plan</p>
+      <h1 class="text-4xl lg:text-5xl font-bold leading-tight max-w-4xl">
+        Fine-tune a small model to beat an API LLM at ICD-10-CM coding
+      </h1>
+      <p class="text-lg text-base-content/80 max-w-3xl">
+        Closed-book diagnosis coding against a locked FY2026 codebook. The big model is fluent and wrong.
+        The small model should be dull and cite the right billable code.
+      </p>
+    </section>
+
+    <section class="grid gap-4 md:grid-cols-3">
+      <div class="bg-base-200 rounded-box p-5">
+        <p class="stat-title">Scope</p>
+        <p class="text-xl font-semibold mt-1">ICD-10-CM FY2026</p>
+        <p class="text-sm text-base-content/70 mt-2">No CPT. No mixed HCPCS head. Optional ICD-10-PCS later.</p>
+      </div>
+      <div class="bg-base-200 rounded-box p-5">
+        <p class="stat-title">Baseline</p>
+        <p class="text-xl font-semibold mt-1">API LLM, no tools</p>
+        <p class="text-sm text-base-content/70 mt-2">Same JSON schema, no codebook in the prompt, no web search.</p>
+      </div>
+      <div class="bg-base-200 rounded-box p-5">
+        <p class="stat-title">Win condition</p>
+        <p class="text-xl font-semibold mt-1">Exact code match</p>
+        <p class="text-sm text-base-content/70 mt-2">Billable codes + sequencing. Fluency does not count.</p>
+      </div>
+    </section>
+
+    <section class="space-y-4">
+      <h2 class="text-2xl font-bold">Why the SLM should win</h2>
+      <p class="text-base-content/80 max-w-3xl">
+        API LLMs fail this task because the source of truth is too large to stuff in a prompt and too precise to paraphrase.
+        A specialist SLM is trained on that source of truth as the label.
+      </p>
+      <div class="overflow-x-auto rounded-box border border-base-content/10 bg-base-200">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Failure of the API LLM</th>
+              <th>What the SLM does instead</th>
+              <th>Why size does not matter</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cannot fit ~70k codes + guidelines in context</td>
+              <td>Weights hold the locked FY2026 tabular, index, and 7th-character tables</td>
+              <td>This is retrieval of a closed set, not open-world reasoning</td>
+            </tr>
+            <tr>
+              <td>Emits fluent near-misses: wrong laterality, dropped 7th character, parent instead of leaf</td>
+              <td>Supervised on billable leaf strings only</td>
+              <td>Exact-match labels punish “almost right”</td>
+            </tr>
+            <tr>
+              <td>Mixes tax years and editions (FY2024 thresholds, old diabetes rules)</td>
+              <td>Every sample tagged <code>icd10cm_fy2026</code></td>
+              <td>One freeze removes the contradiction the LLM was trained on</td>
+            </tr>
+            <tr>
+              <td>Invents codes that look real (<code>S72.14XD</code> style ghosts)</td>
+              <td>Only gold strings that exist in CMS files</td>
+              <td>Valid-code rate is a first-class metric</td>
+            </tr>
+            <tr>
+              <td>Sequences manifestation codes first; misses combination codes</td>
+              <td>Guideline templates with ordered <code>codes</code> + <code>principal</code></td>
+              <td>Procedure is short; the codebook is long</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div role="alert" class="alert alert-info">
+        <span>
+          The fair demo is closed-book. If you paste CR-style guidelines or the whole tabular into the LLM prompt, you are testing RAG, not the API-without-tools claim.
+        </span>
+      </div>
+    </section>
+
+    <section class="space-y-4">
+      <h2 class="text-2xl font-bold">API LLM vs specialist SLM</h2>
+      <p class="text-base-content/80">Same vignette. Same required JSON. No tools.</p>
+      <div class="grid gap-4 lg:grid-cols-2">
+        <div class="rounded-box border border-error/40 bg-base-200 p-5 space-y-3">
+          <p class="badge badge-error badge-soft">Typical API LLM</p>
+          <p class="font-medium">“Left displaced intertrochanteric femur fracture, subsequent encounter, routine healing.”</p>
+          <div class="mockup-code text-sm w-full">
+            <pre><code>{
+  "codes": ["S72.142A"],
+  "principal": "S72.142A"
+}</code></pre>
+          </div>
+          <ul class="list-disc pl-5 text-sm text-base-content/80 space-y-1">
+            <li>Right family, wrong 7th character (<code>A</code> initial vs <code>D</code> subsequent)</li>
+            <li>Sounds confident</li>
+            <li>Fails exact match</li>
+          </ul>
+        </div>
+        <div class="rounded-box border border-success/40 bg-base-200 p-5 space-y-3">
+          <p class="badge badge-success badge-soft">Target SLM</p>
+          <p class="font-medium">Same input, gold label from CMS tabular.</p>
+          <div class="mockup-code text-sm w-full">
+            <pre><code>{
+  "codes": ["S72.142D"],
+  "principal": "S72.142D"
+}</code></pre>
+          </div>
+          <ul class="list-disc pl-5 text-sm text-base-content/80 space-y-1">
+            <li>Billable leaf only</li>
+            <li>7th character from the encounter type</li>
+            <li>Graded by string equality, not style</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="space-y-4">
+      <h2 class="text-2xl font-bold">Scope: what is in, what is out</h2>
+      <p class="text-base-content/80 max-w-3xl">
+        All three appear on a claim. They are not one modeling problem. Mixing them makes the SLM guess which codebook to use — the same failure mode as the LLM.
+      </p>
+      <div class="overflow-x-auto rounded-box border border-base-content/10 bg-base-200">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>System</th>
+              <th>Codes</th>
+              <th>Owner</th>
+              <th>This project</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>ICD-10-CM</td>
+              <td>Diagnoses</td>
+              <td>CMS / CDC</td>
+              <td><span class="badge badge-success badge-soft">Train</span> public FY2026 freeze</td>
+            </tr>
+            <tr>
+              <td>ICD-10-PCS</td>
+              <td>Inpatient procedures</td>
+              <td>CMS</td>
+              <td><span class="badge badge-ghost">Later</span> public, different 7-character tables</td>
+            </tr>
+            <tr>
+              <td>HCPCS Level II</td>
+              <td>DME, drugs, ambulance</td>
+              <td>CMS</td>
+              <td><span class="badge badge-ghost">Later</span> separate task head, not mixed labels</td>
+            </tr>
+            <tr>
+              <td>CPT</td>
+              <td>Physician / outpatient procedures</td>
+              <td>AMA</td>
+              <td><span class="badge badge-error badge-soft">Out</span> license; AMA prohibits training / fine-tuning on the CPT data file</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="space-y-4">
+      <h2 class="text-2xl font-bold">How training data is built</h2>
+      <p class="text-base-content/80 max-w-3xl">
+        Gold comes from official files, not from an LLM. One fiscal-year freeze. Split by code family so we do not test memorization of the same leaf twice.
+      </p>
+      <div class="mermaid">
+flowchart TD
+  cms["CMS / CDC FY2026 files"]
+  cms --> tabular["Tabular + code descriptions"]
+  cms --> index["Alphabetic index"]
+  cms --> guides["Official coding guidelines PDF"]
+  tabular --> lookup["code_lookup"]
+  tabular --> seventh["laterality_7th"]
+  index --> idx["index_lookup"]
+  guides --> seq["sequencing templates"]
+  guides --> excl["excludes1 / excludes2"]
+  lookup --> jsonl["SFT JSONL messages"]
+  seventh --> jsonl
+  idx --> jsonl
+  seq --> jsonl
+  excl --> jsonl
+  jsonl --> train["Train by code-family split"]
+  jsonl --> hold["Holdout families for eval"]
+  hold --> slm["Fine-tuned SLM"]
+  hold --> api["API LLM closed-book"]
+  slm --> score["Exact match / micro-F1 / valid-code rate"]
+  api --> score
+      </div>
+      <p class="text-sm text-base-content/60">Sources: CMS ICD-10-CM FY2026 code descriptions, tabular/index zip, and FY2026 guidelines PDF.</p>
+    </section>
+
+    <section class="space-y-4">
+      <h2 class="text-2xl font-bold">Labels</h2>
+      <p class="text-base-content/80 max-w-3xl">
+        Not a 70k-way softmax. The label is the assistant JSON. Grade the structured fields.
+      </p>
+      <div class="overflow-x-auto rounded-box border border-base-content/10 bg-base-200">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Task</th>
+              <th>Input</th>
+              <th>Label</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>code_lookup</code></td>
+              <td>Official description</td>
+              <td>One billable code</td>
+            </tr>
+            <tr>
+              <td><code>index_lookup</code></td>
+              <td>Alphabetic index term</td>
+              <td>Code or see-also target</td>
+            </tr>
+            <tr>
+              <td><code>laterality_7th</code></td>
+              <td>Diagnosis + encounter</td>
+              <td>Full code including 7th character</td>
+            </tr>
+            <tr>
+              <td><code>sequencing</code></td>
+              <td>2–4 stated conditions</td>
+              <td>Ordered <code>codes</code> + <code>principal</code></td>
+            </tr>
+            <tr>
+              <td><code>excludes</code></td>
+              <td>Two diagnoses</td>
+              <td>Valid together or not, plus which note</td>
+            </tr>
+            <tr>
+              <td><code>not_billable</code></td>
+              <td>Header / category text</td>
+              <td>Reject parent; name a child leaf</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="mockup-code w-full text-sm">
+        <pre><code>{
+  "messages": [
+    {"role": "system", "content": "You are an ICD-10-CM FY2026 coder. Return JSON only."},
+    {"role": "user", "content": "Type 2 diabetes mellitus with diabetic CKD, stage 3a."},
+    {"role": "assistant", "content": "{\"codes\":[\"E11.22\",\"N18.31\"],\"principal\":\"E11.22\"}"}
+  ]
+}</code></pre>
+      </div>
+      <p class="text-sm text-base-content/70">
+        Target size: about 80–150k SFT rows (lookups + 7th character + sequencing + excludes). Split holdout by subtree (e.g. all <code>S72.14*</code>), not random rows.
+      </p>
+    </section>
+
+    <section class="space-y-4">
+      <h2 class="text-2xl font-bold">Evaluation databases</h2>
+      <p class="text-base-content/80 max-w-3xl">
+        Most famous ICD papers use MIMIC. PhysioNet forbids sending that text to a normal OpenAI/Anthropic API.
+        For SLM vs API LLM, use sets you are allowed to ship off-box.
+      </p>
+      <div class="overflow-x-auto rounded-box border border-base-content/10 bg-base-200">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Set</th>
+              <th>What it is</th>
+              <th>API LLM?</th>
+              <th>Role</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>CMS holdout</td>
+              <td>Held-out code families from FY2026 tabular / index / guideline templates</td>
+              <td><span class="badge badge-success badge-soft">Yes</span></td>
+              <td><strong>Primary.</strong> Matches the training task.</td>
+            </tr>
+            <tr>
+              <td>MedCodER / ACI-BENCH</td>
+              <td>~200 synthetic outpatient notes with expert ICD-10-CM + evidence</td>
+              <td><span class="badge badge-success badge-soft">Yes</span></td>
+              <td>Secondary. Public prose notes; paper already has GPT-4o numbers.</td>
+            </tr>
+            <tr>
+              <td>MIMIC-IV-ICD</td>
+              <td>~430k admissions, discharge notes → ICD-10</td>
+              <td><span class="badge badge-error badge-soft">No</span></td>
+              <td>Academic only, local LLM. Different job: long-note multi-label.</td>
+            </tr>
+            <tr>
+              <td>MDACE</td>
+              <td>302 MIMIC charts + evidence spans</td>
+              <td><span class="badge badge-error badge-soft">No</span></td>
+              <td>Local only. Expert evidence, still PhysioNet.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid gap-4 md:grid-cols-2">
+        <div class="bg-base-200 rounded-box p-5 space-y-2">
+          <h3 class="font-semibold">Score both models the same way</h3>
+          <ul class="list-disc pl-5 text-sm space-y-1 text-base-content/80">
+            <li>Exact billable code match</li>
+            <li>Micro-F1 and macro-F1 on the code set</li>
+            <li>Valid-code rate (exists in FY2026)</li>
+            <li>Principal / order on sequencing items</li>
+            <li>Optional parent-code F1 for “right family, wrong 7th character”</li>
+          </ul>
+        </div>
+        <div class="bg-base-200 rounded-box p-5 space-y-2">
+          <h3 class="font-semibold">Do not do this</h3>
+          <ul class="list-disc pl-5 text-sm space-y-1 text-base-content/80">
+            <li>Train on lookups, declare failure only on MIMIC-IV-Full</li>
+            <li>Let the LLM emit prose and grade with another LLM</li>
+            <li>Put the codebook in the API system prompt and still call it closed-book</li>
+            <li>Send MIMIC notes to a consumer API key</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="space-y-4">
+      <h2 class="text-2xl font-bold">Build sequence</h2>
+      <ul class="steps steps-vertical lg:steps-horizontal w-full">
+        <li class="step step-primary">Freeze FY2026 files</li>
+        <li class="step">Parse tabular / index / 7th char</li>
+        <li class="step">Write guideline templates</li>
+        <li class="step">Family split + JSONL</li>
+        <li class="step">SFT the SLM</li>
+        <li class="step">Score vs API LLM</li>
+      </ul>
+      <ol class="list-decimal pl-5 space-y-2 text-base-content/80">
+        <li>Download one CMS freeze: code descriptions, tabular/index, guidelines. Stamp every row <code>icd10cm_fy2026</code>.</li>
+        <li>Generate lookup, index, 7th-character, sequencing, and excludes tasks. No free-form “what should we treat” medical advice.</li>
+        <li>Hold out whole subtrees. Keep a small human-readable fail set (diabetes+CKD, femur 7th character, Excludes1 pairs).</li>
+        <li>Fine-tune a small instruction model (1B–8B class) on the JSON schema only.</li>
+        <li>Run the same holdout through GPT-4o / Claude API, tools off, schema forced. Publish exact-match delta.</li>
+      </ol>
+    </section>
+
+    <section class="space-y-4">
+      <h2 class="text-2xl font-bold">Risks</h2>
+      <div class="overflow-x-auto rounded-box border border-base-content/10 bg-base-200">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Risk</th>
+              <th>Why it happens</th>
+              <th>Mitigation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>SLM memorizes descriptions, fails on real notes</td>
+              <td>Training text is CMS wording, not clinician prose</td>
+              <td>Secondary eval on MedCodER; add paraphrased descriptions in train, not new gold codes</td>
+            </tr>
+            <tr>
+              <td>LLM wins if the prompt contains the chapter</td>
+              <td>That is RAG, not the stated constraint</td>
+              <td>Two columns: closed-book (claim) vs codebook-in-prompt (honesty check)</td>
+            </tr>
+            <tr>
+              <td>Year drift</td>
+              <td>CMS updates ICD-10-CM every FY</td>
+              <td>One freeze in the model card; do not mix April and October files</td>
+            </tr>
+            <tr>
+              <td>CPT leakage</td>
+              <td>Tempting to “just add procedures”</td>
+              <td>AMA terms prohibit training on the CPT data file. Retrieval only, if ever.</td>
+            </tr>
+            <tr>
+              <td>MIMIC comparison is illegal or apples-to-oranges</td>
+              <td>DUA + long-note XMLC vs codebook SFT</td>
+              <td>Do not use MIMIC for the API bake-off</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="space-y-6">
+      <h2 class="text-2xl font-bold">Open choices</h2>
+      <p class="text-base-content/80">Queue an answer here, then Send to Agent in Lavish. Scope above stays unless you change it.</p>
+
+      <form
+        class="rounded-box border border-base-content/10 bg-base-200 p-5 space-y-3"
+        data-lavish-question="eval-set"
+        onsubmit="event.preventDefault(); const choice = new FormData(event.currentTarget).get('eval'); if (choice) window.lavish.queuePrompt('Use this first evaluation set: ' + choice, { tag: 'choice', text: 'First eval: ' + choice, element: event.currentTarget, data: { question: 'eval-set', answer: choice } });"
+      >
+        <p class="font-semibold">First public bake-off against the API LLM</p>
+        <label class="label cursor-pointer justify-start gap-3">
+          <input type="radio" class="radio radio-primary" name="eval" value="cms-holdout-only" />
+          <span>CMS holdout only — fastest, matches training</span>
+        </label>
+        <label class="label cursor-pointer justify-start gap-3">
+          <input type="radio" class="radio radio-primary" name="eval" value="cms-plus-medcoder" />
+          <span>CMS holdout + MedCodER notes — better generalization story</span>
+        </label>
+        <button type="submit" class="btn btn-primary btn-sm">Queue this answer</button>
+      </form>
+
+      <form
+        class="rounded-box border border-base-content/10 bg-base-200 p-5 space-y-3"
+        data-lavish-question="base-model"
+        onsubmit="event.preventDefault(); const choice = new FormData(event.currentTarget).get('model'); if (choice) window.lavish.queuePrompt('Fine-tune this base model class: ' + choice, { tag: 'choice', text: 'Base model: ' + choice, element: event.currentTarget, data: { question: 'base-model', answer: choice } });"
+      >
+        <p class="font-semibold">Base model class</p>
+        <label class="label cursor-pointer justify-start gap-3">
+          <input type="radio" class="radio radio-primary" name="model" value="1b-3b" />
+          <span>1B–3B — cheapest demo, highest overfit risk</span>
+        </label>
+        <label class="label cursor-pointer justify-start gap-3">
+          <input type="radio" class="radio radio-primary" name="model" value="7b-8b" />
+          <span>7B–8B — more headroom for sequencing and notes</span>
+        </label>
+        <label class="label cursor-pointer justify-start gap-3">
+          <input type="radio" class="radio radio-primary" name="model" value="undecided" />
+          <span>Pick after a tiny lookup smoke test</span>
+        </label>
+        <button type="submit" class="btn btn-primary btn-sm">Queue this answer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="border-t border-base-content/10 px-4 py-6 text-sm text-base-content/60">
+    ICD-10-CM specialist SLM plan. Design: DaisyUI luxury (empty repo, no product tokens). Annotate in Lavish and send feedback.
+  </footer>
+
+  <script type="module">
+    import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.15.0/dist/mermaid.esm.min.mjs";
+
+    const darkQuery = window.matchMedia("(prefers-color-scheme: dark)");
+    const paint = document.createElement("canvas").getContext("2d");
+    function toRgba(color) {
+      paint.clearRect(0, 0, 1, 1);
+      paint.fillStyle = "#000";
+      paint.fillStyle = color;
+      paint.fillRect(0, 0, 1, 1);
+      return paint.getImageData(0, 0, 1, 1).data;
+    }
+    function compositeRgba(foreground, background) {
+      const foregroundAlpha = foreground[3] / 255;
+      const backgroundAlpha = background[3] / 255;
+      const alpha = foregroundAlpha + backgroundAlpha * (1 - foregroundAlpha);
+      if (alpha === 0) return [0, 0, 0, 0];
+      return [
+        (foreground[0] * foregroundAlpha + background[0] * backgroundAlpha * (1 - foregroundAlpha)) / alpha,
+        (foreground[1] * foregroundAlpha + background[1] * backgroundAlpha * (1 - foregroundAlpha)) / alpha,
+        (foreground[2] * foregroundAlpha + background[2] * backgroundAlpha * (1 - foregroundAlpha)) / alpha,
+        alpha * 255,
+      ];
+    }
+    function pageIsDark() {
+      const root = document.documentElement;
+      const rootBackground = toRgba(getComputedStyle(root).backgroundColor);
+      const bodyBackground = document.body ? toRgba(getComputedStyle(document.body).backgroundColor) : [0, 0, 0, 0];
+      const [r, g, b, a] = compositeRgba(bodyBackground, rootBackground);
+      if (a > 0) {
+        return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255 < 0.5;
+      }
+      const colorScheme = getComputedStyle(root).colorScheme;
+      if (colorScheme.includes("dark") && !colorScheme.includes("light")) return true;
+      if (colorScheme.includes("light") && !colorScheme.includes("dark")) return false;
+      return darkQuery.matches;
+    }
+
+    const diagrams = [...document.querySelectorAll(".mermaid")].map((el) => ({ el, src: el.textContent }));
+    let applied;
+    let rendering = false;
+    let queued = false;
+    function queueRender() {
+      queued = true;
+      if (rendering) return;
+      void render();
+    }
+    async function render() {
+      rendering = true;
+      try {
+        while (queued) {
+          queued = false;
+          const theme = pageIsDark() ? "dark" : "default";
+          if (theme === applied) continue;
+          mermaid.initialize({ startOnLoad: false, theme, securityLevel: "strict" });
+          for (const { el, src } of diagrams) {
+            el.removeAttribute("data-processed");
+            el.textContent = src;
+          }
+          try {
+            await mermaid.run({ nodes: diagrams.map((d) => d.el) });
+          } catch (error) {
+            console.error("Mermaid diagram render failed:", error);
+            return;
+          }
+          applied = theme;
+        }
+      } finally {
+        rendering = false;
+        if (queued) queueRender();
+      }
+    }
+
+    if (document.readyState === "complete") queueRender();
+    else window.addEventListener("load", queueRender, { once: true });
+    const themeObserver = new MutationObserver(queueRender);
+    for (const el of [document.documentElement, document.body]) {
+      if (!el) continue;
+      themeObserver.observe(el, { attributes: true, attributeFilter: ["data-theme", "class", "style"] });
+    }
+    document.addEventListener("change", queueRender, true);
+    document.addEventListener(
+      "transitionend",
+      ({ propertyName }) => {
+        if (propertyName === "background-color") queueRender();
+      },
+      true,
+    );
+    darkQuery.addEventListener("change", queueRender);
+  </script>
+</body>
+</html>

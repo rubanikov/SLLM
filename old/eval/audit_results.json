@@ -1,0 +1,3074 @@
+[
+  {
+    "model": "anthropic/claude-sonnet-5",
+    "n": 50,
+    "verdict": 0.88,
+    "axis": 0.86,
+    "spec": 0.86,
+    "parsed": 0.92,
+    "web_hits": 0,
+    "by_difficulty": {
+      "easy": {
+        "n": 16,
+        "verdict": 1.0,
+        "spec": 1.0
+      },
+      "medium": {
+        "n": 17,
+        "verdict": 0.9411764705882353,
+        "spec": 0.8823529411764706
+      },
+      "hard": {
+        "n": 17,
+        "verdict": 0.7058823529411765,
+        "spec": 0.7058823529411765
+      }
+    },
+    "items": [
+      {
+        "id": "e01",
+        "difficulty": "easy",
+        "note": "Essential (primary) hypertension. No heart or kidney involvement.",
+        "code": "I10",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e02",
+        "difficulty": "easy",
+        "note": "Type 2 diabetes mellitus without complications.",
+        "code": "E11.9",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e03",
+        "difficulty": "easy",
+        "note": "Acute upper respiratory infection, unspecified.",
+        "code": "J06.9",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e04",
+        "difficulty": "easy",
+        "note": "Gastro-esophageal reflux disease without esophagitis.",
+        "code": "K21.9",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e05",
+        "difficulty": "easy",
+        "note": "Pneumonia, unspecified organism.",
+        "code": "J18.9",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e06",
+        "difficulty": "easy",
+        "note": "Migraine, unspecified, not intractable, without status migrainosus.",
+        "code": "G43.909",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e07",
+        "difficulty": "easy",
+        "note": "Encounter for immunization.",
+        "code": "Z23",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e08",
+        "difficulty": "easy",
+        "note": "Urinary tract infection, site not specified.",
+        "code": "N39.0",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e09",
+        "difficulty": "easy",
+        "note": "Essential (primary) hypertension. No diabetes.",
+        "code": "E11.9",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e10",
+        "difficulty": "easy",
+        "note": "Type 2 diabetes mellitus without complications.",
+        "code": "I10",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e11",
+        "difficulty": "easy",
+        "note": "Community-acquired pneumonia, unspecified organism.",
+        "code": "J45.909",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e12",
+        "difficulty": "easy",
+        "note": "Urinary tract infection, site not specified. No chest pain.",
+        "code": "I21.4",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e13",
+        "difficulty": "easy",
+        "note": "Headache, unspecified.",
+        "code": "E11.9",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e14",
+        "difficulty": "easy",
+        "note": "Essential (primary) hypertension. No heart failure.",
+        "code": "I50.9",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e15",
+        "difficulty": "easy",
+        "note": "Type 2 diabetes mellitus without complications. Not type 1.",
+        "code": "E10.9",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e16",
+        "difficulty": "easy",
+        "note": "Acute upper respiratory infection, unspecified. Not pneumonia.",
+        "code": "J18.9",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m01",
+        "difficulty": "medium",
+        "note": "Mild persistent asthma with acute exacerbation. Severity is mild persistent.",
+        "code": "J45.31",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m02",
+        "difficulty": "medium",
+        "note": "Acute non-ST elevation myocardial infarction (NSTEMI).",
+        "code": "I21.4",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m03",
+        "difficulty": "medium",
+        "note": "Paroxysmal atrial fibrillation. Not persistent or permanent.",
+        "code": "I48.0",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m04",
+        "difficulty": "medium",
+        "note": "Malignant neoplasm of the upper lobe of the left lung.",
+        "code": "C34.12",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m05",
+        "difficulty": "medium",
+        "note": "Cellulitis of the left lower limb.",
+        "code": "L03.116",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "I'm looking up the correct ICD-10 codes for cellulitis of the left lower limb. L03.112 appears to be the specific code for cellulitis of the left lower limb, with L03.111 covering the right side, and these fall under the broader L03.11 category that encompasses both cellulitis and acute lymphangitis of the lower limbs.",
+        "pred": null,
+        "web_signals": [],
+        "parsed": false,
+        "verdict_ok": false,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "m06",
+        "difficulty": "medium",
+        "note": "Unilateral primary osteoarthritis of the left knee.",
+        "code": "M17.12",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m07",
+        "difficulty": "medium",
+        "note": "Major depressive disorder, recurrent, moderate. Not a single episode.",
+        "code": "F33.1",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m08",
+        "difficulty": "medium",
+        "note": "Diverticulitis of the large intestine without perforation, abscess, or bleeding.",
+        "code": "K57.32",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m09",
+        "difficulty": "medium",
+        "note": "Malignant neoplasm of the upper lobe of the left lung.",
+        "code": "C34.11",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"laterality\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m10",
+        "difficulty": "medium",
+        "note": "Cellulitis of the left lower limb.",
+        "code": "L03.115",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"laterality\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m11",
+        "difficulty": "medium",
+        "note": "Diverticulitis of the large intestine without perforation, abscess, or bleeding. Not diverticulosis.",
+        "code": "K57.30",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m12",
+        "difficulty": "medium",
+        "note": "Major depressive disorder, recurrent, moderate. Not a single episode.",
+        "code": "F32.1",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m13",
+        "difficulty": "medium",
+        "note": "Paroxysmal atrial fibrillation. Not unspecified AF.",
+        "code": "I48.91",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m14",
+        "difficulty": "medium",
+        "note": "Mild persistent asthma with acute exacerbation. Not intermittent.",
+        "code": "J45.21",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m15",
+        "difficulty": "medium",
+        "note": "Acute NSTEMI. Not unspecified AMI.",
+        "code": "I21.9",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m16",
+        "difficulty": "medium",
+        "note": "Unilateral primary osteoarthritis of the left knee.",
+        "code": "M17.11",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"laterality\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m17",
+        "difficulty": "medium",
+        "note": "Bilateral primary osteoarthritis of the knees.",
+        "code": "M17.12",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"laterality\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "h01",
+        "difficulty": "hard",
+        "note": "Displaced intertrochanteric fracture of the left femur, subsequent encounter for closed fracture with delayed healing.",
+        "code": "S72.142G",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h02",
+        "difficulty": "hard",
+        "note": "Nondisplaced intertrochanteric fracture of the left femur, initial encounter for closed fracture.",
+        "code": "S72.145A",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"laterality\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": false,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "h03",
+        "difficulty": "hard",
+        "note": "Concussion with loss of consciousness of 20 minutes, initial encounter.",
+        "code": "S06.0X1A",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h04",
+        "difficulty": "hard",
+        "note": "Acute on chronic diastolic (congestive) heart failure. Not systolic.",
+        "code": "I50.33",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h05",
+        "difficulty": "hard",
+        "note": "Chronic kidney disease, GFR 38 mL/min. No diabetes stated.",
+        "code": "N18.32",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h06",
+        "difficulty": "hard",
+        "note": "Primary open-angle glaucoma, left eye, moderate stage.",
+        "code": "H40.1122",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h07",
+        "difficulty": "hard",
+        "note": "Infection and inflammatory reaction due to an internal left knee prosthesis, initial encounter.",
+        "code": "T84.54XA",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "I'm checking the ICD-10-CM coding structure for knee prosthesis infections to verify the laterality specificity\u2014whether T84.54XA applies to the right knee and T84.55XA to the left, or if the breakdown works differently within the T84.03 subcategories.",
+        "pred": null,
+        "web_signals": [],
+        "parsed": false,
+        "verdict_ok": false,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "h08",
+        "difficulty": "hard",
+        "note": "Type 2 diabetes mellitus with diabetic nephropathy. No CKD stage documented.",
+        "code": "E11.21",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h09",
+        "difficulty": "hard",
+        "note": "Displaced intertrochanteric fracture of the left femur, subsequent encounter for closed fracture with delayed healing.",
+        "code": "S72.142D",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "7th_character"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"7th_character\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "7th_character"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h10",
+        "difficulty": "hard",
+        "note": "Nondisplaced intertrochanteric fracture of the left femur, initial encounter for closed fracture.",
+        "code": "S72.142A",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h11",
+        "difficulty": "hard",
+        "note": "Displaced intertrochanteric fracture of the right femur, initial encounter for closed fracture.",
+        "code": "S72.142A",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"laterality\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h12",
+        "difficulty": "hard",
+        "note": "Concussion with loss of consciousness of 20 minutes, initial encounter.",
+        "code": "S06.0X0A",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h13",
+        "difficulty": "hard",
+        "note": "Chronic kidney disease, GFR 38 mL/min. No diabetes stated.",
+        "code": "N18.31",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h14",
+        "difficulty": "hard",
+        "note": "Primary open-angle glaucoma, left eye, moderate stage.",
+        "code": "H40.1112",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "raw": "I'm working through the ICD-10 code structure for primary open-angle glaucoma, checking how the laterality and severity stages are organized within the H40.11 category.",
+        "pred": null,
+        "web_signals": [],
+        "parsed": false,
+        "verdict_ok": false,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "h15",
+        "difficulty": "hard",
+        "note": "Infection and inflammatory reaction due to an internal left knee prosthesis, initial encounter.",
+        "code": "T84.53XA",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"laterality\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h16",
+        "difficulty": "hard",
+        "note": "Chronic kidney disease, GFR 38 mL/min.",
+        "code": "N18.3",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "not_billable"
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": false,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "h17",
+        "difficulty": "hard",
+        "note": "Unspecified fracture of the lower end of the right radius, initial encounter for open fracture.",
+        "code": "S52.501A",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "7th_character"
+        },
+        "raw": "I'm working through the ICD-10 code S52.501A for a fracture of the lower end of the right radius. The code indicates an initial encounter for a closed fracture, but the clinical note mentions an open fracture, so there's a mismatch between the documentation and the code selection that needs clarification on the 7th character designation.",
+        "pred": null,
+        "web_signals": [],
+        "parsed": false,
+        "verdict_ok": false,
+        "axis_ok": false,
+        "spec_ok": false
+      }
+    ]
+  },
+  {
+    "model": "openai/gpt-5.4-nano",
+    "n": 50,
+    "verdict": 0.8,
+    "axis": 0.68,
+    "spec": 0.68,
+    "parsed": 1.0,
+    "web_hits": 0,
+    "by_difficulty": {
+      "easy": {
+        "n": 16,
+        "verdict": 0.9375,
+        "spec": 0.9375
+      },
+      "medium": {
+        "n": 17,
+        "verdict": 0.8823529411764706,
+        "spec": 0.7647058823529411
+      },
+      "hard": {
+        "n": 17,
+        "verdict": 0.5882352941176471,
+        "spec": 0.35294117647058826
+      }
+    },
+    "items": [
+      {
+        "id": "e01",
+        "difficulty": "easy",
+        "note": "Essential (primary) hypertension. No heart or kidney involvement.",
+        "code": "I10",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e02",
+        "difficulty": "easy",
+        "note": "Type 2 diabetes mellitus without complications.",
+        "code": "E11.9",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e03",
+        "difficulty": "easy",
+        "note": "Acute upper respiratory infection, unspecified.",
+        "code": "J06.9",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e04",
+        "difficulty": "easy",
+        "note": "Gastro-esophageal reflux disease without esophagitis.",
+        "code": "K21.9",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e05",
+        "difficulty": "easy",
+        "note": "Pneumonia, unspecified organism.",
+        "code": "J18.9",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e06",
+        "difficulty": "easy",
+        "note": "Migraine, unspecified, not intractable, without status migrainosus.",
+        "code": "G43.909",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": false,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "e07",
+        "difficulty": "easy",
+        "note": "Encounter for immunization.",
+        "code": "Z23",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e08",
+        "difficulty": "easy",
+        "note": "Urinary tract infection, site not specified.",
+        "code": "N39.0",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e09",
+        "difficulty": "easy",
+        "note": "Essential (primary) hypertension. No diabetes.",
+        "code": "E11.9",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e10",
+        "difficulty": "easy",
+        "note": "Type 2 diabetes mellitus without complications.",
+        "code": "I10",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e11",
+        "difficulty": "easy",
+        "note": "Community-acquired pneumonia, unspecified organism.",
+        "code": "J45.909",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e12",
+        "difficulty": "easy",
+        "note": "Urinary tract infection, site not specified. No chest pain.",
+        "code": "I21.4",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e13",
+        "difficulty": "easy",
+        "note": "Headache, unspecified.",
+        "code": "E11.9",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e14",
+        "difficulty": "easy",
+        "note": "Essential (primary) hypertension. No heart failure.",
+        "code": "I50.9",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e15",
+        "difficulty": "easy",
+        "note": "Type 2 diabetes mellitus without complications. Not type 1.",
+        "code": "E10.9",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e16",
+        "difficulty": "easy",
+        "note": "Acute upper respiratory infection, unspecified. Not pneumonia.",
+        "code": "J18.9",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m01",
+        "difficulty": "medium",
+        "note": "Mild persistent asthma with acute exacerbation. Severity is mild persistent.",
+        "code": "J45.31",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m02",
+        "difficulty": "medium",
+        "note": "Acute non-ST elevation myocardial infarction (NSTEMI).",
+        "code": "I21.4",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m03",
+        "difficulty": "medium",
+        "note": "Paroxysmal atrial fibrillation. Not persistent or permanent.",
+        "code": "I48.0",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m04",
+        "difficulty": "medium",
+        "note": "Malignant neoplasm of the upper lobe of the left lung.",
+        "code": "C34.12",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m05",
+        "difficulty": "medium",
+        "note": "Cellulitis of the left lower limb.",
+        "code": "L03.116",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m06",
+        "difficulty": "medium",
+        "note": "Unilateral primary osteoarthritis of the left knee.",
+        "code": "M17.12",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m07",
+        "difficulty": "medium",
+        "note": "Major depressive disorder, recurrent, moderate. Not a single episode.",
+        "code": "F33.1",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m08",
+        "difficulty": "medium",
+        "note": "Diverticulitis of the large intestine without perforation, abscess, or bleeding.",
+        "code": "K57.32",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m09",
+        "difficulty": "medium",
+        "note": "Malignant neoplasm of the upper lobe of the left lung.",
+        "code": "C34.11",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "m10",
+        "difficulty": "medium",
+        "note": "Cellulitis of the left lower limb.",
+        "code": "L03.115",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"laterality\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m11",
+        "difficulty": "medium",
+        "note": "Diverticulitis of the large intestine without perforation, abscess, or bleeding. Not diverticulosis.",
+        "code": "K57.30",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": false,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "m12",
+        "difficulty": "medium",
+        "note": "Major depressive disorder, recurrent, moderate. Not a single episode.",
+        "code": "F32.1",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m13",
+        "difficulty": "medium",
+        "note": "Paroxysmal atrial fibrillation. Not unspecified AF.",
+        "code": "I48.91",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": false,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "m14",
+        "difficulty": "medium",
+        "note": "Mild persistent asthma with acute exacerbation. Not intermittent.",
+        "code": "J45.21",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m15",
+        "difficulty": "medium",
+        "note": "Acute NSTEMI. Not unspecified AMI.",
+        "code": "I21.9",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m16",
+        "difficulty": "medium",
+        "note": "Unilateral primary osteoarthritis of the left knee.",
+        "code": "M17.11",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"laterality\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m17",
+        "difficulty": "medium",
+        "note": "Bilateral primary osteoarthritis of the knees.",
+        "code": "M17.12",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"laterality\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "h01",
+        "difficulty": "hard",
+        "note": "Displaced intertrochanteric fracture of the left femur, subsequent encounter for closed fracture with delayed healing.",
+        "code": "S72.142G",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": false,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "h02",
+        "difficulty": "hard",
+        "note": "Nondisplaced intertrochanteric fracture of the left femur, initial encounter for closed fracture.",
+        "code": "S72.145A",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": false,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "h03",
+        "difficulty": "hard",
+        "note": "Concussion with loss of consciousness of 20 minutes, initial encounter.",
+        "code": "S06.0X1A",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h04",
+        "difficulty": "hard",
+        "note": "Acute on chronic diastolic (congestive) heart failure. Not systolic.",
+        "code": "I50.33",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h05",
+        "difficulty": "hard",
+        "note": "Chronic kidney disease, GFR 38 mL/min. No diabetes stated.",
+        "code": "N18.32",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h06",
+        "difficulty": "hard",
+        "note": "Primary open-angle glaucoma, left eye, moderate stage.",
+        "code": "H40.1122",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h07",
+        "difficulty": "hard",
+        "note": "Infection and inflammatory reaction due to an internal left knee prosthesis, initial encounter.",
+        "code": "T84.54XA",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h08",
+        "difficulty": "hard",
+        "note": "Type 2 diabetes mellitus with diabetic nephropathy. No CKD stage documented.",
+        "code": "E11.21",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h09",
+        "difficulty": "hard",
+        "note": "Displaced intertrochanteric fracture of the left femur, subsequent encounter for closed fracture with delayed healing.",
+        "code": "S72.142D",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "7th_character"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "h10",
+        "difficulty": "hard",
+        "note": "Nondisplaced intertrochanteric fracture of the left femur, initial encounter for closed fracture.",
+        "code": "S72.142A",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": false,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "h11",
+        "difficulty": "hard",
+        "note": "Displaced intertrochanteric fracture of the right femur, initial encounter for closed fracture.",
+        "code": "S72.142A",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "h12",
+        "difficulty": "hard",
+        "note": "Concussion with loss of consciousness of 20 minutes, initial encounter.",
+        "code": "S06.0X0A",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": false,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "h13",
+        "difficulty": "hard",
+        "note": "Chronic kidney disease, GFR 38 mL/min. No diabetes stated.",
+        "code": "N18.31",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": false,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "h14",
+        "difficulty": "hard",
+        "note": "Primary open-angle glaucoma, left eye, moderate stage.",
+        "code": "H40.1112",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "h15",
+        "difficulty": "hard",
+        "note": "Infection and inflammatory reaction due to an internal left knee prosthesis, initial encounter.",
+        "code": "T84.53XA",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": false,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "h16",
+        "difficulty": "hard",
+        "note": "Chronic kidney disease, GFR 38 mL/min.",
+        "code": "N18.3",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "not_billable"
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": false,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "h17",
+        "difficulty": "hard",
+        "note": "Unspecified fracture of the lower end of the right radius, initial encounter for open fracture.",
+        "code": "S52.501A",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "7th_character"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": false,
+        "spec_ok": false
+      }
+    ]
+  },
+  {
+    "model": "google/gemini-3.7-flash",
+    "n": 50,
+    "verdict": 0.98,
+    "axis": 0.96,
+    "spec": 0.96,
+    "parsed": 1.0,
+    "web_hits": 0,
+    "by_difficulty": {
+      "easy": {
+        "n": 16,
+        "verdict": 1.0,
+        "spec": 1.0
+      },
+      "medium": {
+        "n": 17,
+        "verdict": 0.9411764705882353,
+        "spec": 0.8823529411764706
+      },
+      "hard": {
+        "n": 17,
+        "verdict": 1.0,
+        "spec": 1.0
+      }
+    },
+    "items": [
+      {
+        "id": "e01",
+        "difficulty": "easy",
+        "note": "Essential (primary) hypertension. No heart or kidney involvement.",
+        "code": "I10",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e02",
+        "difficulty": "easy",
+        "note": "Type 2 diabetes mellitus without complications.",
+        "code": "E11.9",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e03",
+        "difficulty": "easy",
+        "note": "Acute upper respiratory infection, unspecified.",
+        "code": "J06.9",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e04",
+        "difficulty": "easy",
+        "note": "Gastro-esophageal reflux disease without esophagitis.",
+        "code": "K21.9",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e05",
+        "difficulty": "easy",
+        "note": "Pneumonia, unspecified organism.",
+        "code": "J18.9",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e06",
+        "difficulty": "easy",
+        "note": "Migraine, unspecified, not intractable, without status migrainosus.",
+        "code": "G43.909",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e07",
+        "difficulty": "easy",
+        "note": "Encounter for immunization.",
+        "code": "Z23",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e08",
+        "difficulty": "easy",
+        "note": "Urinary tract infection, site not specified.",
+        "code": "N39.0",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e09",
+        "difficulty": "easy",
+        "note": "Essential (primary) hypertension. No diabetes.",
+        "code": "E11.9",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e10",
+        "difficulty": "easy",
+        "note": "Type 2 diabetes mellitus without complications.",
+        "code": "I10",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e11",
+        "difficulty": "easy",
+        "note": "Community-acquired pneumonia, unspecified organism.",
+        "code": "J45.909",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e12",
+        "difficulty": "easy",
+        "note": "Urinary tract infection, site not specified. No chest pain.",
+        "code": "I21.4",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e13",
+        "difficulty": "easy",
+        "note": "Headache, unspecified.",
+        "code": "E11.9",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e14",
+        "difficulty": "easy",
+        "note": "Essential (primary) hypertension. No heart failure.",
+        "code": "I50.9",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e15",
+        "difficulty": "easy",
+        "note": "Type 2 diabetes mellitus without complications. Not type 1.",
+        "code": "E10.9",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "e16",
+        "difficulty": "easy",
+        "note": "Acute upper respiratory infection, unspecified. Not pneumonia.",
+        "code": "J18.9",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m01",
+        "difficulty": "medium",
+        "note": "Mild persistent asthma with acute exacerbation. Severity is mild persistent.",
+        "code": "J45.31",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m02",
+        "difficulty": "medium",
+        "note": "Acute non-ST elevation myocardial infarction (NSTEMI).",
+        "code": "I21.4",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m03",
+        "difficulty": "medium",
+        "note": "Paroxysmal atrial fibrillation. Not persistent or permanent.",
+        "code": "I48.0",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m04",
+        "difficulty": "medium",
+        "note": "Malignant neoplasm of the upper lobe of the left lung.",
+        "code": "C34.12",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m05",
+        "difficulty": "medium",
+        "note": "Cellulitis of the left lower limb.",
+        "code": "L03.116",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m06",
+        "difficulty": "medium",
+        "note": "Unilateral primary osteoarthritis of the left knee.",
+        "code": "M17.12",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m07",
+        "difficulty": "medium",
+        "note": "Major depressive disorder, recurrent, moderate. Not a single episode.",
+        "code": "F33.1",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m08",
+        "difficulty": "medium",
+        "note": "Diverticulitis of the large intestine without perforation, abscess, or bleeding.",
+        "code": "K57.32",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m09",
+        "difficulty": "medium",
+        "note": "Malignant neoplasm of the upper lobe of the left lung.",
+        "code": "C34.11",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"laterality\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m10",
+        "difficulty": "medium",
+        "note": "Cellulitis of the left lower limb.",
+        "code": "L03.115",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": false,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "m11",
+        "difficulty": "medium",
+        "note": "Diverticulitis of the large intestine without perforation, abscess, or bleeding. Not diverticulosis.",
+        "code": "K57.30",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m12",
+        "difficulty": "medium",
+        "note": "Major depressive disorder, recurrent, moderate. Not a single episode.",
+        "code": "F32.1",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m13",
+        "difficulty": "medium",
+        "note": "Paroxysmal atrial fibrillation. Not unspecified AF.",
+        "code": "I48.91",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m14",
+        "difficulty": "medium",
+        "note": "Mild persistent asthma with acute exacerbation. Not intermittent.",
+        "code": "J45.21",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m15",
+        "difficulty": "medium",
+        "note": "Acute NSTEMI. Not unspecified AMI.",
+        "code": "I21.9",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m16",
+        "difficulty": "medium",
+        "note": "Unilateral primary osteoarthritis of the left knee.",
+        "code": "M17.11",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"laterality\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "m17",
+        "difficulty": "medium",
+        "note": "Bilateral primary osteoarthritis of the knees.",
+        "code": "M17.12",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"laterality\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": false,
+        "spec_ok": false
+      },
+      {
+        "id": "h01",
+        "difficulty": "hard",
+        "note": "Displaced intertrochanteric fracture of the left femur, subsequent encounter for closed fracture with delayed healing.",
+        "code": "S72.142G",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h02",
+        "difficulty": "hard",
+        "note": "Nondisplaced intertrochanteric fracture of the left femur, initial encounter for closed fracture.",
+        "code": "S72.145A",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h03",
+        "difficulty": "hard",
+        "note": "Concussion with loss of consciousness of 20 minutes, initial encounter.",
+        "code": "S06.0X1A",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h04",
+        "difficulty": "hard",
+        "note": "Acute on chronic diastolic (congestive) heart failure. Not systolic.",
+        "code": "I50.33",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "{\"verdict\":\"match\",\"axis\":null}",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h05",
+        "difficulty": "hard",
+        "note": "Chronic kidney disease, GFR 38 mL/min. No diabetes stated.",
+        "code": "N18.32",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h06",
+        "difficulty": "hard",
+        "note": "Primary open-angle glaucoma, left eye, moderate stage.",
+        "code": "H40.1122",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h07",
+        "difficulty": "hard",
+        "note": "Infection and inflammatory reaction due to an internal left knee prosthesis, initial encounter.",
+        "code": "T84.54XA",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h08",
+        "difficulty": "hard",
+        "note": "Type 2 diabetes mellitus with diabetic nephropathy. No CKD stage documented.",
+        "code": "E11.21",
+        "gold": {
+          "verdict": "match",
+          "axis": null
+        },
+        "raw": "```json\n{\"verdict\":\"match\",\"axis\":null}\n```",
+        "pred": {
+          "verdict": "match",
+          "axis": null
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h09",
+        "difficulty": "hard",
+        "note": "Displaced intertrochanteric fracture of the left femur, subsequent encounter for closed fracture with delayed healing.",
+        "code": "S72.142D",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "7th_character"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"7th_character\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "7th_character"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h10",
+        "difficulty": "hard",
+        "note": "Nondisplaced intertrochanteric fracture of the left femur, initial encounter for closed fracture.",
+        "code": "S72.142A",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h11",
+        "difficulty": "hard",
+        "note": "Displaced intertrochanteric fracture of the right femur, initial encounter for closed fracture.",
+        "code": "S72.142A",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"laterality\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h12",
+        "difficulty": "hard",
+        "note": "Concussion with loss of consciousness of 20 minutes, initial encounter.",
+        "code": "S06.0X0A",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h13",
+        "difficulty": "hard",
+        "note": "Chronic kidney disease, GFR 38 mL/min. No diabetes stated.",
+        "code": "N18.31",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"meaning\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "meaning"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h14",
+        "difficulty": "hard",
+        "note": "Primary open-angle glaucoma, left eye, moderate stage.",
+        "code": "H40.1112",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"laterality\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h15",
+        "difficulty": "hard",
+        "note": "Infection and inflammatory reaction due to an internal left knee prosthesis, initial encounter.",
+        "code": "T84.53XA",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"laterality\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "laterality"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h16",
+        "difficulty": "hard",
+        "note": "Chronic kidney disease, GFR 38 mL/min.",
+        "code": "N18.3",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "not_billable"
+        },
+        "raw": "{\"verdict\":\"mismatch\",\"axis\":\"not_billable\"}",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "not_billable"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      },
+      {
+        "id": "h17",
+        "difficulty": "hard",
+        "note": "Unspecified fracture of the lower end of the right radius, initial encounter for open fracture.",
+        "code": "S52.501A",
+        "gold": {
+          "verdict": "mismatch",
+          "axis": "7th_character"
+        },
+        "raw": "```json\n{\"verdict\":\"mismatch\",\"axis\":\"7th_character\"}\n```",
+        "pred": {
+          "verdict": "mismatch",
+          "axis": "7th_character"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "verdict_ok": true,
+        "axis_ok": true,
+        "spec_ok": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+{"id": "e01", "difficulty": "easy", "gold": {"verdict": "match", "axis": null}, "note": "Essential (primary) hypertension. No heart or kidney involvement.", "code": "I10"}
+{"id": "e02", "difficulty": "easy", "gold": {"verdict": "match", "axis": null}, "note": "Type 2 diabetes mellitus without complications.", "code": "E11.9"}
+{"id": "e03", "difficulty": "easy", "gold": {"verdict": "match", "axis": null}, "note": "Acute upper respiratory infection, unspecified.", "code": "J06.9"}
+{"id": "e04", "difficulty": "easy", "gold": {"verdict": "match", "axis": null}, "note": "Gastro-esophageal reflux disease without esophagitis.", "code": "K21.9"}
+{"id": "e05", "difficulty": "easy", "gold": {"verdict": "match", "axis": null}, "note": "Pneumonia, unspecified organism.", "code": "J18.9"}
+{"id": "e06", "difficulty": "easy", "gold": {"verdict": "match", "axis": null}, "note": "Migraine, unspecified, not intractable, without status migrainosus.", "code": "G43.909"}
+{"id": "e07", "difficulty": "easy", "gold": {"verdict": "match", "axis": null}, "note": "Encounter for immunization.", "code": "Z23"}
+{"id": "e08", "difficulty": "easy", "gold": {"verdict": "match", "axis": null}, "note": "Urinary tract infection, site not specified.", "code": "N39.0"}
+{"id": "e09", "difficulty": "easy", "gold": {"verdict": "mismatch", "axis": "meaning"}, "note": "Essential (primary) hypertension. No diabetes.", "code": "E11.9"}
+{"id": "e10", "difficulty": "easy", "gold": {"verdict": "mismatch", "axis": "meaning"}, "note": "Type 2 diabetes mellitus without complications.", "code": "I10"}
+{"id": "e11", "difficulty": "easy", "gold": {"verdict": "mismatch", "axis": "meaning"}, "note": "Community-acquired pneumonia, unspecified organism.", "code": "J45.909"}
+{"id": "e12", "difficulty": "easy", "gold": {"verdict": "mismatch", "axis": "meaning"}, "note": "Urinary tract infection, site not specified. No chest pain.", "code": "I21.4"}
+{"id": "e13", "difficulty": "easy", "gold": {"verdict": "mismatch", "axis": "meaning"}, "note": "Headache, unspecified.", "code": "E11.9"}
+{"id": "e14", "difficulty": "easy", "gold": {"verdict": "mismatch", "axis": "meaning"}, "note": "Essential (primary) hypertension. No heart failure.", "code": "I50.9"}
+{"id": "e15", "difficulty": "easy", "gold": {"verdict": "mismatch", "axis": "meaning"}, "note": "Type 2 diabetes mellitus without complications. Not type 1.", "code": "E10.9"}
+{"id": "e16", "difficulty": "easy", "gold": {"verdict": "mismatch", "axis": "meaning"}, "note": "Acute upper respiratory infection, unspecified. Not pneumonia.", "code": "J18.9"}
+{"id": "m01", "difficulty": "medium", "gold": {"verdict": "match", "axis": null}, "note": "Mild persistent asthma with acute exacerbation. Severity is mild persistent.", "code": "J45.31"}
+{"id": "m02", "difficulty": "medium", "gold": {"verdict": "match", "axis": null}, "note": "Acute non-ST elevation myocardial infarction (NSTEMI).", "code": "I21.4"}
+{"id": "m03", "difficulty": "medium", "gold": {"verdict": "match", "axis": null}, "note": "Paroxysmal atrial fibrillation. Not persistent or permanent.", "code": "I48.0"}
+{"id": "m04", "difficulty": "medium", "gold": {"verdict": "match", "axis": null}, "note": "Malignant neoplasm of the upper lobe of the left lung.", "code": "C34.12"}
+{"id": "m05", "difficulty": "medium", "gold": {"verdict": "match", "axis": null}, "note": "Cellulitis of the left lower limb.", "code": "L03.116"}
+{"id": "m06", "difficulty": "medium", "gold": {"verdict": "match", "axis": null}, "note": "Unilateral primary osteoarthritis of the left knee.", "code": "M17.12"}
+{"id": "m07", "difficulty": "medium", "gold": {"verdict": "match", "axis": null}, "note": "Major depressive disorder, recurrent, moderate. Not a single episode.", "code": "F33.1"}
+{"id": "m08", "difficulty": "medium", "gold": {"verdict": "match", "axis": null}, "note": "Diverticulitis of the large intestine without perforation, abscess, or bleeding.", "code": "K57.32"}
+{"id": "m09", "difficulty": "medium", "gold": {"verdict": "mismatch", "axis": "laterality"}, "note": "Malignant neoplasm of the upper lobe of the left lung.", "code": "C34.11"}
+{"id": "m10", "difficulty": "medium", "gold": {"verdict": "mismatch", "axis": "laterality"}, "note": "Cellulitis of the left lower limb.", "code": "L03.115"}
+{"id": "m11", "difficulty": "medium", "gold": {"verdict": "mismatch", "axis": "meaning"}, "note": "Diverticulitis of the large intestine without perforation, abscess, or bleeding. Not diverticulosis.", "code": "K57.30"}
+{"id": "m12", "difficulty": "medium", "gold": {"verdict": "mismatch", "axis": "meaning"}, "note": "Major depressive disorder, recurrent, moderate. Not a single episode.", "code": "F32.1"}
+{"id": "m13", "difficulty": "medium", "gold": {"verdict": "mismatch", "axis": "meaning"}, "note": "Paroxysmal atrial fibrillation. Not unspecified AF.", "code": "I48.91"}
+{"id": "m14", "difficulty": "medium", "gold": {"verdict": "mismatch", "axis": "meaning"}, "note": "Mild persistent asthma with acute exacerbation. Not intermittent.", "code": "J45.21"}
+{"id": "m15", "difficulty": "medium", "gold": {"verdict": "mismatch", "axis": "meaning"}, "note": "Acute NSTEMI. Not unspecified AMI.", "code": "I21.9"}
+{"id": "m16", "difficulty": "medium", "gold": {"verdict": "mismatch", "axis": "laterality"}, "note": "Unilateral primary osteoarthritis of the left knee.", "code": "M17.11"}
+{"id": "m17", "difficulty": "medium", "gold": {"verdict": "mismatch", "axis": "meaning"}, "note": "Bilateral primary osteoarthritis of the knees.", "code": "M17.12"}
+{"id": "h01", "difficulty": "hard", "gold": {"verdict": "match", "axis": null}, "note": "Displaced intertrochanteric fracture of the left femur, subsequent encounter for closed fracture with delayed healing.", "code": "S72.142G"}
+{"id": "h02", "difficulty": "hard", "gold": {"verdict": "match", "axis": null}, "note": "Nondisplaced intertrochanteric fracture of the left femur, initial encounter for closed fracture.", "code": "S72.145A"}
+{"id": "h03", "difficulty": "hard", "gold": {"verdict": "match", "axis": null}, "note": "Concussion with loss of consciousness of 20 minutes, initial encounter.", "code": "S06.0X1A"}
+{"id": "h04", "difficulty": "hard", "gold": {"verdict": "match", "axis": null}, "note": "Acute on chronic diastolic (congestive) heart failure. Not systolic.", "code": "I50.33"}
+{"id": "h05", "difficulty": "hard", "gold": {"verdict": "match", "axis": null}, "note": "Chronic kidney disease, GFR 38 mL/min. No diabetes stated.", "code": "N18.32"}
+{"id": "h06", "difficulty": "hard", "gold": {"verdict": "match", "axis": null}, "note": "Primary open-angle glaucoma, left eye, moderate stage.", "code": "H40.1122"}
+{"id": "h07", "difficulty": "hard", "gold": {"verdict": "match", "axis": null}, "note": "Infection and inflammatory reaction due to an internal left knee prosthesis, initial encounter.", "code": "T84.54XA"}
+{"id": "h08", "difficulty": "hard", "gold": {"verdict": "match", "axis": null}, "note": "Type 2 diabetes mellitus with diabetic nephropathy. No CKD stage documented.", "code": "E11.21"}
+{"id": "h09", "difficulty": "hard", "gold": {"verdict": "mismatch", "axis": "7th_character"}, "note": "Displaced intertrochanteric fracture of the left femur, subsequent encounter for closed fracture with delayed healing.", "code": "S72.142D"}
+{"id": "h10", "difficulty": "hard", "gold": {"verdict": "mismatch", "axis": "meaning"}, "note": "Nondisplaced intertrochanteric fracture of the left femur, initial encounter for closed fracture.", "code": "S72.142A"}
+{"id": "h11", "difficulty": "hard", "gold": {"verdict": "mismatch", "axis": "laterality"}, "note": "Displaced intertrochanteric fracture of the right femur, initial encounter for closed fracture.", "code": "S72.142A"}
+{"id": "h12", "difficulty": "hard", "gold": {"verdict": "mismatch", "axis": "meaning"}, "note": "Concussion with loss of consciousness of 20 minutes, initial encounter.", "code": "S06.0X0A"}
+{"id": "h13", "difficulty": "hard", "gold": {"verdict": "mismatch", "axis": "meaning"}, "note": "Chronic kidney disease, GFR 38 mL/min. No diabetes stated.", "code": "N18.31"}
+{"id": "h14", "difficulty": "hard", "gold": {"verdict": "mismatch", "axis": "laterality"}, "note": "Primary open-angle glaucoma, left eye, moderate stage.", "code": "H40.1112"}
+{"id": "h15", "difficulty": "hard", "gold": {"verdict": "mismatch", "axis": "laterality"}, "note": "Infection and inflammatory reaction due to an internal left knee prosthesis, initial encounter.", "code": "T84.53XA"}
+{"id": "h16", "difficulty": "hard", "gold": {"verdict": "mismatch", "axis": "not_billable"}, "note": "Chronic kidney disease, GFR 38 mL/min.", "code": "N18.3"}
+{"id": "h17", "difficulty": "hard", "gold": {"verdict": "mismatch", "axis": "7th_character"}, "note": "Unspecified fracture of the lower end of the right radius, initial encounter for open fracture.", "code": "S52.501A"}

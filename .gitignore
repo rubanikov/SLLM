@@ -1,0 +1,18 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+mlflow.db
+mlruns/
+
+# Large downloaded/generated artifacts -- not code, don't belong in git.
+# Model checkpoints live on the HF Hub (see Verification Requirements);
+# raw source data is re-downloadable from its documented origin.
+finetune/adapters/
+finetune/adapters_v2/
+data/raw/
+data/medqa_original/
+data/raw_pull/
+eval/raw_pull/
+old/data/icd10cm_fy2026.jsonl
+old/data/raw/

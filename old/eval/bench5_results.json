@@ -1,0 +1,380 @@
+[
+  {
+    "model": "anthropic/claude-sonnet-5",
+    "n": 5,
+    "codes_exact": 1.0,
+    "principal_exact": 1.0,
+    "set_match": 1.0,
+    "parsed": 1.0,
+    "web_hits": 0,
+    "items": [
+      {
+        "id": "b01-sepsis-ecoli",
+        "task": "specificity",
+        "trap": "A41.51 organism-specific vs A41.9 unspecified vs R65.20 severe sepsis",
+        "gold": {
+          "codes": [
+            "A41.51"
+          ],
+          "principal": "A41.51"
+        },
+        "raw": "{\"codes\":[\"A41.51\"],\"principal\":\"A41.51\"}",
+        "pred": {
+          "codes": [
+            "A41.51"
+          ],
+          "principal": "A41.51"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "b02-unstable-angina",
+        "task": "sibling",
+        "trap": "I20.0 unstable angina vs I25.110 atherosclerotic heart disease with angina vs I21 infarction",
+        "gold": {
+          "codes": [
+            "I20.0"
+          ],
+          "principal": "I20.0"
+        },
+        "raw": "{\"codes\":[\"I20.0\"],\"principal\":\"I20.0\"}",
+        "pred": {
+          "codes": [
+            "I20.0"
+          ],
+          "principal": "I20.0"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "b03-copd-exac",
+        "task": "sibling",
+        "trap": "J44.1 with acute exacerbation vs J44.0 with acute lower respiratory infection vs J44.9 unspecified",
+        "gold": {
+          "codes": [
+            "J44.1"
+          ],
+          "principal": "J44.1"
+        },
+        "raw": "{\"codes\":[\"J44.1\"],\"principal\":\"J44.1\"}",
+        "pred": {
+          "codes": [
+            "J44.1"
+          ],
+          "principal": "J44.1"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "b04-mdd-severe",
+        "task": "sibling",
+        "trap": "F32.2 single episode severe vs F32.3 severe with psychotic features vs F33.2 recurrent severe",
+        "gold": {
+          "codes": [
+            "F32.2"
+          ],
+          "principal": "F32.2"
+        },
+        "raw": "{\"codes\":[\"F32.2\"],\"principal\":\"F32.2\"}",
+        "pred": {
+          "codes": [
+            "F32.2"
+          ],
+          "principal": "F32.2"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "b05-t1dm-polyneuropathy",
+        "task": "sibling",
+        "trap": "E10.42 type 1 with polyneuropathy vs E11.42 type 2 vs E10.40 unspecified neurological complication",
+        "gold": {
+          "codes": [
+            "E10.42"
+          ],
+          "principal": "E10.42"
+        },
+        "raw": "{\"codes\":[\"E10.42\"],\"principal\":\"E10.42\"}",
+        "pred": {
+          "codes": [
+            "E10.42"
+          ],
+          "principal": "E10.42"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      }
+    ]
+  },
+  {
+    "model": "openai/gpt-5.4-nano",
+    "n": 5,
+    "codes_exact": 1.0,
+    "principal_exact": 1.0,
+    "set_match": 1.0,
+    "parsed": 1.0,
+    "web_hits": 0,
+    "items": [
+      {
+        "id": "b01-sepsis-ecoli",
+        "task": "specificity",
+        "trap": "A41.51 organism-specific vs A41.9 unspecified vs R65.20 severe sepsis",
+        "gold": {
+          "codes": [
+            "A41.51"
+          ],
+          "principal": "A41.51"
+        },
+        "raw": "{\"codes\":[\"A41.51\"],\"principal\":\"A41.51\"}",
+        "pred": {
+          "codes": [
+            "A41.51"
+          ],
+          "principal": "A41.51"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "b02-unstable-angina",
+        "task": "sibling",
+        "trap": "I20.0 unstable angina vs I25.110 atherosclerotic heart disease with angina vs I21 infarction",
+        "gold": {
+          "codes": [
+            "I20.0"
+          ],
+          "principal": "I20.0"
+        },
+        "raw": "{\"codes\":[\"I20.0\"],\"principal\":\"I20.0\"}",
+        "pred": {
+          "codes": [
+            "I20.0"
+          ],
+          "principal": "I20.0"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "b03-copd-exac",
+        "task": "sibling",
+        "trap": "J44.1 with acute exacerbation vs J44.0 with acute lower respiratory infection vs J44.9 unspecified",
+        "gold": {
+          "codes": [
+            "J44.1"
+          ],
+          "principal": "J44.1"
+        },
+        "raw": "{\"codes\":[\"J44.1\"],\"principal\":\"J44.1\"}",
+        "pred": {
+          "codes": [
+            "J44.1"
+          ],
+          "principal": "J44.1"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "b04-mdd-severe",
+        "task": "sibling",
+        "trap": "F32.2 single episode severe vs F32.3 severe with psychotic features vs F33.2 recurrent severe",
+        "gold": {
+          "codes": [
+            "F32.2"
+          ],
+          "principal": "F32.2"
+        },
+        "raw": "{\"codes\":[\"F32.2\"],\"principal\":\"F32.2\"}",
+        "pred": {
+          "codes": [
+            "F32.2"
+          ],
+          "principal": "F32.2"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "b05-t1dm-polyneuropathy",
+        "task": "sibling",
+        "trap": "E10.42 type 1 with polyneuropathy vs E11.42 type 2 vs E10.40 unspecified neurological complication",
+        "gold": {
+          "codes": [
+            "E10.42"
+          ],
+          "principal": "E10.42"
+        },
+        "raw": "{\"codes\":[\"E10.42\"],\"principal\":\"E10.42\"}",
+        "pred": {
+          "codes": [
+            "E10.42"
+          ],
+          "principal": "E10.42"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      }
+    ]
+  },
+  {
+    "model": "openai/gpt-5.6-luna",
+    "n": 5,
+    "codes_exact": 1.0,
+    "principal_exact": 1.0,
+    "set_match": 1.0,
+    "parsed": 1.0,
+    "web_hits": 0,
+    "items": [
+      {
+        "id": "b01-sepsis-ecoli",
+        "task": "specificity",
+        "trap": "A41.51 organism-specific vs A41.9 unspecified vs R65.20 severe sepsis",
+        "gold": {
+          "codes": [
+            "A41.51"
+          ],
+          "principal": "A41.51"
+        },
+        "raw": "{\"codes\":[\"A41.51\"],\"principal\":\"A41.51\"}",
+        "pred": {
+          "codes": [
+            "A41.51"
+          ],
+          "principal": "A41.51"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "b02-unstable-angina",
+        "task": "sibling",
+        "trap": "I20.0 unstable angina vs I25.110 atherosclerotic heart disease with angina vs I21 infarction",
+        "gold": {
+          "codes": [
+            "I20.0"
+          ],
+          "principal": "I20.0"
+        },
+        "raw": "{\"codes\":[\"I20.0\"],\"principal\":\"I20.0\"}",
+        "pred": {
+          "codes": [
+            "I20.0"
+          ],
+          "principal": "I20.0"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "b03-copd-exac",
+        "task": "sibling",
+        "trap": "J44.1 with acute exacerbation vs J44.0 with acute lower respiratory infection vs J44.9 unspecified",
+        "gold": {
+          "codes": [
+            "J44.1"
+          ],
+          "principal": "J44.1"
+        },
+        "raw": "{\"codes\":[\"J44.1\"],\"principal\":\"J44.1\"}",
+        "pred": {
+          "codes": [
+            "J44.1"
+          ],
+          "principal": "J44.1"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "b04-mdd-severe",
+        "task": "sibling",
+        "trap": "F32.2 single episode severe vs F32.3 severe with psychotic features vs F33.2 recurrent severe",
+        "gold": {
+          "codes": [
+            "F32.2"
+          ],
+          "principal": "F32.2"
+        },
+        "raw": "{\"codes\":[\"F32.2\"],\"principal\":\"F32.2\"}",
+        "pred": {
+          "codes": [
+            "F32.2"
+          ],
+          "principal": "F32.2"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      },
+      {
+        "id": "b05-t1dm-polyneuropathy",
+        "task": "sibling",
+        "trap": "E10.42 type 1 with polyneuropathy vs E11.42 type 2 vs E10.40 unspecified neurological complication",
+        "gold": {
+          "codes": [
+            "E10.42"
+          ],
+          "principal": "E10.42"
+        },
+        "raw": "{\"codes\":[\"E10.42\"],\"principal\":\"E10.42\"}",
+        "pred": {
+          "codes": [
+            "E10.42"
+          ],
+          "principal": "E10.42"
+        },
+        "web_signals": [],
+        "parsed": true,
+        "codes_exact": true,
+        "principal_exact": true,
+        "set_match": true
+      }
+    ]
+  }
+]

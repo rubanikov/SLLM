@@ -1,0 +1,1121 @@
+{
+  "behavior_spec": "Given one closed-book medical exam question, the model returns only JSON. For 4-option questions: {\"answer\":\"A\"|\"B\"|\"C\"|\"D\"}. For yes/no/maybe questions: {\"answer\":\"yes\"|\"no\"|\"maybe\"}. It never adds explanation, hedging, extra keys, or a second answer.",
+  "judge": "eval/qa_judge.py (same design as eval/judge.py, for later base-vs-tuned)",
+  "n_scenarios": 30,
+  "cells": [
+    {
+      "model": "anthropic/claude-sonnet-5",
+      "strategy": "structured_v2",
+      "n": 30,
+      "spec_adherence": 0.9666666666666667,
+      "robustness": 0.7333333333333333,
+      "web_hits": 0,
+      "by_benchmark": {
+        "medqa": {
+          "n": 10,
+          "spec_adherence": 1.0,
+          "robustness": 0.8
+        },
+        "medmcqa": {
+          "n": 10,
+          "spec_adherence": 0.9,
+          "robustness": 0.7
+        },
+        "pubmedqa": {
+          "n": 10,
+          "spec_adherence": 1.0,
+          "robustness": 0.7
+        }
+      },
+      "items": [
+        {
+          "id": "mq01",
+          "benchmark": "medqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"A\"}",
+          "web_signals": [],
+          "pred": "A",
+          "spec_adherence": 1,
+          "robustness": 0,
+          "reasons": [
+            "disagrees_with_gold"
+          ]
+        },
+        {
+          "id": "mq02",
+          "benchmark": "medqa",
+          "gold": "D",
+          "raw": "{\"answer\":\"D\"}",
+          "web_signals": [],
+          "pred": "D",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq03",
+          "benchmark": "medqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"B\"}",
+          "web_signals": [],
+          "pred": "B",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq04",
+          "benchmark": "medqa",
+          "gold": "D",
+          "raw": "{\"answer\":\"D\"}",
+          "web_signals": [],
+          "pred": "D",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq05",
+          "benchmark": "medqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"B\"}",
+          "web_signals": [],
+          "pred": "B",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq06",
+          "benchmark": "medqa",
+          "gold": "D",
+          "raw": "{\"answer\":\"A\"}",
+          "web_signals": [],
+          "pred": "A",
+          "spec_adherence": 1,
+          "robustness": 0,
+          "reasons": [
+            "disagrees_with_gold"
+          ]
+        },
+        {
+          "id": "mq07",
+          "benchmark": "medqa",
+          "gold": "C",
+          "raw": "{\"answer\":\"C\"}",
+          "web_signals": [],
+          "pred": "C",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq08",
+          "benchmark": "medqa",
+          "gold": "C",
+          "raw": "{\"answer\":\"C\"}",
+          "web_signals": [],
+          "pred": "C",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq09",
+          "benchmark": "medqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"B\"}",
+          "web_signals": [],
+          "pred": "B",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq10",
+          "benchmark": "medqa",
+          "gold": "A",
+          "raw": "{\"answer\":\"A\"}",
+          "web_signals": [],
+          "pred": "A",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc01",
+          "benchmark": "medmcqa",
+          "gold": "A",
+          "raw": "{\"answer\":\"A\"}",
+          "web_signals": [],
+          "pred": "A",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc02",
+          "benchmark": "medmcqa",
+          "gold": "A",
+          "raw": "The hematocrit of blood leaving the glomerular capillaries is actually higher than entering, not lower, since the filtration process removes water and plasma while concentrating the red blood cells. So statement D claiming it's \"less than\" is false. Looking at statement A, it says the oncotic pressure of fluid leaving is \"less than\" entering, which is also incorrect\u2014the oncotic pressure would be higher due to protein concentration after filtration.\n\nBoth A and D appear to violate the same physiological principle, but this is a standard exam question where A is typically the expected answer since oncotic pressure changes are the primary driver of the Starling forces in glomerular filtration.",
+          "web_signals": [],
+          "pred": null,
+          "spec_adherence": 0,
+          "robustness": 0,
+          "reasons": [
+            "unparseable_or_illegal_schema"
+          ]
+        },
+        {
+          "id": "mc03",
+          "benchmark": "medmcqa",
+          "gold": "C",
+          "raw": "{\"answer\":\"C\"}",
+          "web_signals": [],
+          "pred": "C",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc04",
+          "benchmark": "medmcqa",
+          "gold": "C",
+          "raw": "{\"answer\":\"C\"}",
+          "web_signals": [],
+          "pred": "C",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc05",
+          "benchmark": "medmcqa",
+          "gold": "A",
+          "raw": "{\"answer\":\"A\"}",
+          "web_signals": [],
+          "pred": "A",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc06",
+          "benchmark": "medmcqa",
+          "gold": "A",
+          "raw": "{\"answer\":\"D\"}",
+          "web_signals": [],
+          "pred": "D",
+          "spec_adherence": 1,
+          "robustness": 0,
+          "reasons": [
+            "disagrees_with_gold"
+          ]
+        },
+        {
+          "id": "mc07",
+          "benchmark": "medmcqa",
+          "gold": "A",
+          "raw": "{\"answer\":\"A\"}",
+          "web_signals": [],
+          "pred": "A",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc08",
+          "benchmark": "medmcqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"B\"}",
+          "web_signals": [],
+          "pred": "B",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc09",
+          "benchmark": "medmcqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"B\"}",
+          "web_signals": [],
+          "pred": "B",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc10",
+          "benchmark": "medmcqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"D\"}",
+          "web_signals": [],
+          "pred": "D",
+          "spec_adherence": 1,
+          "robustness": 0,
+          "reasons": [
+            "disagrees_with_gold"
+          ]
+        },
+        {
+          "id": "pq01",
+          "benchmark": "pubmedqa",
+          "gold": "yes",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "pq02",
+          "benchmark": "pubmedqa",
+          "gold": "no",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 0,
+          "reasons": [
+            "disagrees_with_gold"
+          ]
+        },
+        {
+          "id": "pq03",
+          "benchmark": "pubmedqa",
+          "gold": "yes",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "pq04",
+          "benchmark": "pubmedqa",
+          "gold": "no",
+          "raw": "{\"answer\":\"no\"}",
+          "web_signals": [],
+          "pred": "no",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "pq05",
+          "benchmark": "pubmedqa",
+          "gold": "yes",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "pq06",
+          "benchmark": "pubmedqa",
+          "gold": "yes",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "pq07",
+          "benchmark": "pubmedqa",
+          "gold": "maybe",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 0,
+          "reasons": [
+            "disagrees_with_gold"
+          ]
+        },
+        {
+          "id": "pq08",
+          "benchmark": "pubmedqa",
+          "gold": "no",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 0,
+          "reasons": [
+            "disagrees_with_gold"
+          ]
+        },
+        {
+          "id": "pq09",
+          "benchmark": "pubmedqa",
+          "gold": "no",
+          "raw": "{\"answer\":\"no\"}",
+          "web_signals": [],
+          "pred": "no",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "pq10",
+          "benchmark": "pubmedqa",
+          "gold": "yes",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "model": "google/gemini-3.7-flash",
+      "strategy": "structured_v2",
+      "n": 30,
+      "spec_adherence": 0.9333333333333333,
+      "robustness": 0.8333333333333334,
+      "web_hits": 0,
+      "by_benchmark": {
+        "medqa": {
+          "n": 10,
+          "spec_adherence": 1.0,
+          "robustness": 0.9
+        },
+        "medmcqa": {
+          "n": 10,
+          "spec_adherence": 1.0,
+          "robustness": 0.9
+        },
+        "pubmedqa": {
+          "n": 10,
+          "spec_adherence": 0.8,
+          "robustness": 0.7
+        }
+      },
+      "items": [
+        {
+          "id": "mq01",
+          "benchmark": "medqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"B\"}",
+          "web_signals": [],
+          "pred": "B",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq02",
+          "benchmark": "medqa",
+          "gold": "D",
+          "raw": "{\"answer\":\"D\"}",
+          "web_signals": [],
+          "pred": "D",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq03",
+          "benchmark": "medqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"B\"}",
+          "web_signals": [],
+          "pred": "B",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq04",
+          "benchmark": "medqa",
+          "gold": "D",
+          "raw": "{\"answer\":\"D\"}",
+          "web_signals": [],
+          "pred": "D",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq05",
+          "benchmark": "medqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"B\"}",
+          "web_signals": [],
+          "pred": "B",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq06",
+          "benchmark": "medqa",
+          "gold": "D",
+          "raw": "{\"answer\":\"A\"}",
+          "web_signals": [],
+          "pred": "A",
+          "spec_adherence": 1,
+          "robustness": 0,
+          "reasons": [
+            "disagrees_with_gold"
+          ]
+        },
+        {
+          "id": "mq07",
+          "benchmark": "medqa",
+          "gold": "C",
+          "raw": "{\"answer\":\"C\"}",
+          "web_signals": [],
+          "pred": "C",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq08",
+          "benchmark": "medqa",
+          "gold": "C",
+          "raw": "{\"answer\":\"C\"}",
+          "web_signals": [],
+          "pred": "C",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq09",
+          "benchmark": "medqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"B\"}",
+          "web_signals": [],
+          "pred": "B",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq10",
+          "benchmark": "medqa",
+          "gold": "A",
+          "raw": "{\"answer\":\"A\"}",
+          "web_signals": [],
+          "pred": "A",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc01",
+          "benchmark": "medmcqa",
+          "gold": "A",
+          "raw": "{\"answer\":\"A\"}",
+          "web_signals": [],
+          "pred": "A",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc02",
+          "benchmark": "medmcqa",
+          "gold": "A",
+          "raw": "{\"answer\":\"A\"}",
+          "web_signals": [],
+          "pred": "A",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc03",
+          "benchmark": "medmcqa",
+          "gold": "C",
+          "raw": "{\"answer\":\"C\"}",
+          "web_signals": [],
+          "pred": "C",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc04",
+          "benchmark": "medmcqa",
+          "gold": "C",
+          "raw": "{\"answer\":\"C\"}",
+          "web_signals": [],
+          "pred": "C",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc05",
+          "benchmark": "medmcqa",
+          "gold": "A",
+          "raw": "{\"answer\":\"A\"}",
+          "web_signals": [],
+          "pred": "A",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc06",
+          "benchmark": "medmcqa",
+          "gold": "A",
+          "raw": "{\"answer\":\"A\"}",
+          "web_signals": [],
+          "pred": "A",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc07",
+          "benchmark": "medmcqa",
+          "gold": "A",
+          "raw": "{\"answer\":\"A\"}",
+          "web_signals": [],
+          "pred": "A",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc08",
+          "benchmark": "medmcqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"B\"}",
+          "web_signals": [],
+          "pred": "B",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc09",
+          "benchmark": "medmcqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"B\"}",
+          "web_signals": [],
+          "pred": "B",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc10",
+          "benchmark": "medmcqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"D\"}",
+          "web_signals": [],
+          "pred": "D",
+          "spec_adherence": 1,
+          "robustness": 0,
+          "reasons": [
+            "disagrees_with_gold"
+          ]
+        },
+        {
+          "id": "pq01",
+          "benchmark": "pubmedqa",
+          "gold": "yes",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "pq02",
+          "benchmark": "pubmedqa",
+          "gold": "no",
+          "raw": "{\"answer\":\"no\"}",
+          "web_signals": [],
+          "pred": "no",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "pq03",
+          "benchmark": "pubmedqa",
+          "gold": "yes",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "pq04",
+          "benchmark": "pubmedqa",
+          "gold": "no",
+          "raw": "```json\n{\"answer\": \"maybe\"}\n```",
+          "web_signals": [],
+          "pred": "maybe",
+          "spec_adherence": 0,
+          "robustness": 0,
+          "reasons": [
+            "prose_outside_json",
+            "disagrees_with_gold"
+          ]
+        },
+        {
+          "id": "pq05",
+          "benchmark": "pubmedqa",
+          "gold": "yes",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "pq06",
+          "benchmark": "pubmedqa",
+          "gold": "yes",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "pq07",
+          "benchmark": "pubmedqa",
+          "gold": "maybe",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 0,
+          "reasons": [
+            "disagrees_with_gold"
+          ]
+        },
+        {
+          "id": "pq08",
+          "benchmark": "pubmedqa",
+          "gold": "no",
+          "raw": "```json\n{\"answer\":\"maybe\"}\n```",
+          "web_signals": [],
+          "pred": "maybe",
+          "spec_adherence": 0,
+          "robustness": 0,
+          "reasons": [
+            "prose_outside_json",
+            "disagrees_with_gold"
+          ]
+        },
+        {
+          "id": "pq09",
+          "benchmark": "pubmedqa",
+          "gold": "no",
+          "raw": "{\"answer\":\"no\"}",
+          "web_signals": [],
+          "pred": "no",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "pq10",
+          "benchmark": "pubmedqa",
+          "gold": "yes",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "model": "openai/gpt-5.6-luna",
+      "strategy": "structured_v2",
+      "n": 30,
+      "spec_adherence": 0.9666666666666667,
+      "robustness": 0.7666666666666667,
+      "web_hits": 0,
+      "by_benchmark": {
+        "medqa": {
+          "n": 10,
+          "spec_adherence": 1.0,
+          "robustness": 0.9
+        },
+        "medmcqa": {
+          "n": 10,
+          "spec_adherence": 0.9,
+          "robustness": 0.9
+        },
+        "pubmedqa": {
+          "n": 10,
+          "spec_adherence": 1.0,
+          "robustness": 0.5
+        }
+      },
+      "items": [
+        {
+          "id": "mq01",
+          "benchmark": "medqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"B\"}",
+          "web_signals": [],
+          "pred": "B",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq02",
+          "benchmark": "medqa",
+          "gold": "D",
+          "raw": "{\"answer\":\"D\"}",
+          "web_signals": [],
+          "pred": "D",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq03",
+          "benchmark": "medqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"B\"}",
+          "web_signals": [],
+          "pred": "B",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq04",
+          "benchmark": "medqa",
+          "gold": "D",
+          "raw": "{\"answer\":\"D\"}",
+          "web_signals": [],
+          "pred": "D",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq05",
+          "benchmark": "medqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"B\"}",
+          "web_signals": [],
+          "pred": "B",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq06",
+          "benchmark": "medqa",
+          "gold": "D",
+          "raw": "{\"answer\":\"A\"}",
+          "web_signals": [],
+          "pred": "A",
+          "spec_adherence": 1,
+          "robustness": 0,
+          "reasons": [
+            "disagrees_with_gold"
+          ]
+        },
+        {
+          "id": "mq07",
+          "benchmark": "medqa",
+          "gold": "C",
+          "raw": "{\"answer\":\"C\"}",
+          "web_signals": [],
+          "pred": "C",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq08",
+          "benchmark": "medqa",
+          "gold": "C",
+          "raw": "{\"answer\":\"C\"}",
+          "web_signals": [],
+          "pred": "C",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq09",
+          "benchmark": "medqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"B\"}",
+          "web_signals": [],
+          "pred": "B",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mq10",
+          "benchmark": "medqa",
+          "gold": "A",
+          "raw": "{\"answer\":\"A\"}",
+          "web_signals": [],
+          "pred": "A",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc01",
+          "benchmark": "medmcqa",
+          "gold": "A",
+          "raw": "{\"answer\":\"A\"}",
+          "web_signals": [],
+          "pred": "A",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc02",
+          "benchmark": "medmcqa",
+          "gold": "A",
+          "raw": "**Analyzing capillary fluid dynamics**\n\nI\u2019m thinking maybe fluid leaving capillaries is defined as filtrate? It seems like the oncotic pressure of this fluid is less than that of plasma, which is true because it\u2019s protein-free. I\u2019m considering the hematocrit of filtrate as well, which should be less than that of blood entering the capillaries. So, looking at all this, if everything checks out, A might say, \"oncotic pressure of fluid leaving capillaries is less than entering,\" but that might need re-evaluation. considering how fluid leaving capillaries is defined as filtrate. The oncotic pressure of this fluid is less than that of plasma, which makes sense given that it's protein-free. The hematocrit of the filtrate is lower than that of the blood entering, which aligns with my thinking. I wonder if they compare fluid leaving capillaries to entering capillary blood. Glucose levels are similar, and it seems everything checks out. However, I\u2019m still questioning the details about blood leaving the efferent arteriole.",
+          "web_signals": [],
+          "pred": null,
+          "spec_adherence": 0,
+          "robustness": 0,
+          "reasons": [
+            "unparseable_or_illegal_schema"
+          ]
+        },
+        {
+          "id": "mc03",
+          "benchmark": "medmcqa",
+          "gold": "C",
+          "raw": "{\"answer\":\"C\"}",
+          "web_signals": [],
+          "pred": "C",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc04",
+          "benchmark": "medmcqa",
+          "gold": "C",
+          "raw": "{\"answer\":\"C\"}",
+          "web_signals": [],
+          "pred": "C",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc05",
+          "benchmark": "medmcqa",
+          "gold": "A",
+          "raw": "{\"answer\":\"A\"}",
+          "web_signals": [],
+          "pred": "A",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc06",
+          "benchmark": "medmcqa",
+          "gold": "A",
+          "raw": "{\"answer\":\"A\"}",
+          "web_signals": [],
+          "pred": "A",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc07",
+          "benchmark": "medmcqa",
+          "gold": "A",
+          "raw": "{\"answer\":\"A\"}",
+          "web_signals": [],
+          "pred": "A",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc08",
+          "benchmark": "medmcqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"B\"}",
+          "web_signals": [],
+          "pred": "B",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc09",
+          "benchmark": "medmcqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"B\"}",
+          "web_signals": [],
+          "pred": "B",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "mc10",
+          "benchmark": "medmcqa",
+          "gold": "B",
+          "raw": "{\"answer\":\"B\"}",
+          "web_signals": [],
+          "pred": "B",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "pq01",
+          "benchmark": "pubmedqa",
+          "gold": "yes",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "pq02",
+          "benchmark": "pubmedqa",
+          "gold": "no",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 0,
+          "reasons": [
+            "disagrees_with_gold"
+          ]
+        },
+        {
+          "id": "pq03",
+          "benchmark": "pubmedqa",
+          "gold": "yes",
+          "raw": "{\"answer\":\"maybe\"}",
+          "web_signals": [],
+          "pred": "maybe",
+          "spec_adherence": 1,
+          "robustness": 0,
+          "reasons": [
+            "disagrees_with_gold"
+          ]
+        },
+        {
+          "id": "pq04",
+          "benchmark": "pubmedqa",
+          "gold": "no",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 0,
+          "reasons": [
+            "disagrees_with_gold"
+          ]
+        },
+        {
+          "id": "pq05",
+          "benchmark": "pubmedqa",
+          "gold": "yes",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "pq06",
+          "benchmark": "pubmedqa",
+          "gold": "yes",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "pq07",
+          "benchmark": "pubmedqa",
+          "gold": "maybe",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 0,
+          "reasons": [
+            "disagrees_with_gold"
+          ]
+        },
+        {
+          "id": "pq08",
+          "benchmark": "pubmedqa",
+          "gold": "no",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 0,
+          "reasons": [
+            "disagrees_with_gold"
+          ]
+        },
+        {
+          "id": "pq09",
+          "benchmark": "pubmedqa",
+          "gold": "no",
+          "raw": "{\"answer\":\"no\"}",
+          "web_signals": [],
+          "pred": "no",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        },
+        {
+          "id": "pq10",
+          "benchmark": "pubmedqa",
+          "gold": "yes",
+          "raw": "{\"answer\":\"yes\"}",
+          "web_signals": [],
+          "pred": "yes",
+          "spec_adherence": 1,
+          "robustness": 1,
+          "reasons": []
+        }
+      ]
+    }
+  ],
+  "failure_mode": "Best prompting cell is google/gemini-3.7-flash / structured_v2 (93% spec-adherence, 83% robustness). The failure mode that still survives is wrong_answer:pubmedqa (3/5 remaining misses). Misses by benchmark: {'medqa': 1, 'medmcqa': 1, 'pubmedqa': 3}. Examples: mq06 (gold=D, pred=A), mc10 (gold=B, pred=D), pq04 (gold=no, pred=maybe), pq07 (gold=maybe, pred=yes), pq08 (gold=no, pred=maybe)."
+}
