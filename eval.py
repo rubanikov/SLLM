@@ -30,6 +30,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import subprocess
 import sys
 from contextlib import contextmanager, nullcontext
 from pathlib import Path
@@ -39,6 +40,7 @@ sys.path.insert(0, str(ROOT / "eval"))
 
 import mlflow  # noqa: E402
 import torch  # noqa: E402
+from huggingface_hub import HfApi  # noqa: E402
 from peft import PeftConfig, PeftModel  # noqa: E402
 from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig  # noqa: E402
 
@@ -53,10 +55,34 @@ DEFAULT_EVAL_SET = ROOT / "eval" / "med_bench_ours_15.jsonl"
 DEFAULT_FEWSHOT = ROOT / "eval" / "qa_fewshot_pool.jsonl"
 
 
-def resolve_model(repo_id: str):
-    """Load repo_id as either a full model or a PEFT adapter, auto-detecting which.
+def git_commit_hash() -> str:
+    """Exact eval-code commit this run executed against -- the other half of
+    'pinned versions'. Fails loudly rather than silently reporting a stale or
+    wrong hash if run outside a git checkout."""
+    return subprocess.run(
+        ["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True, check=True
+    ).stdout.strip()
 
-    Returns (tokenizer, model, is_adapter, base_repo)."""
+
+def resolve_hf_revision(repo_id: str, requested: str | None) -> str:
+    """Pin to an exact HF Hub commit sha -- either the one the caller asked
+    for, or (default) whatever main currently resolves to, captured *before*
+    loading so the run is reproducible even if someone pushes to the repo
+    five minutes later."""
+    if requested:
+        return requested
+    api = HfApi()
+    return api.model_info(repo_id).sha
+
+
+def resolve_model(repo_id: str, revision: str | None = None):
+    """Load repo_id as either a full model or a PEFT adapter, auto-detecting which.
+    Always loads a pinned commit sha, never a moving branch ref.
+
+    Returns (tokenizer, model, is_adapter, base_repo, model_revision, base_revision)."""
+    model_revision = resolve_hf_revision(repo_id, revision)
+    print(f"Pinning {repo_id} to commit {model_revision}")
+
     quant_config = BitsAndBytesConfig(
         load_in_4bit=True,
         bnb_4bit_compute_dtype=torch.bfloat16,
@@ -64,24 +90,29 @@ def resolve_model(repo_id: str):
         bnb_4bit_use_double_quant=True,
     )
     try:
-        adapter_config = PeftConfig.from_pretrained(repo_id)
+        adapter_config = PeftConfig.from_pretrained(repo_id, revision=model_revision)
     except ValueError:
         adapter_config = None
 
     if adapter_config is not None:
         base_repo = adapter_config.base_model_name_or_path
-        print(f"{repo_id} is a PEFT adapter; base model is {base_repo}")
-        tokenizer = AutoTokenizer.from_pretrained(base_repo)
-        base_model = AutoModelForCausalLM.from_pretrained(base_repo, quantization_config=quant_config, device_map="auto")
-        model = PeftModel.from_pretrained(base_model, repo_id)
+        base_revision = resolve_hf_revision(base_repo, None)
+        print(f"{repo_id} is a PEFT adapter; base model is {base_repo} pinned to {base_revision}")
+        tokenizer = AutoTokenizer.from_pretrained(base_repo, revision=base_revision)
+        base_model = AutoModelForCausalLM.from_pretrained(
+            base_repo, revision=base_revision, quantization_config=quant_config, device_map="auto"
+        )
+        model = PeftModel.from_pretrained(base_model, repo_id, revision=model_revision)
         model.eval()
-        return tokenizer, model, True, base_repo
+        return tokenizer, model, True, base_repo, model_revision, base_revision
 
     print(f"{repo_id} is a standalone model")
-    tokenizer = AutoTokenizer.from_pretrained(repo_id)
-    model = AutoModelForCausalLM.from_pretrained(repo_id, quantization_config=quant_config, device_map="auto")
+    tokenizer = AutoTokenizer.from_pretrained(repo_id, revision=model_revision)
+    model = AutoModelForCausalLM.from_pretrained(
+        repo_id, revision=model_revision, quantization_config=quant_config, device_map="auto"
+    )
     model.eval()
-    return tokenizer, model, False, repo_id
+    return tokenizer, model, False, repo_id, model_revision, model_revision
 
 
 @contextmanager
@@ -152,7 +183,9 @@ def eval_cell(
     return cell, transcript_rows
 
 
-def log_to_mlflow(cells: list[dict], model_name: str, model_repo: str, out_json: Path, out_jsonl: Path) -> None:
+def log_to_mlflow(
+    cells: list[dict], model_name: str, model_repo: str, pins: dict, out_json: Path, out_jsonl: Path
+) -> None:
     init_tracking()
     run_id = find_run_id(model_repo)
     run = mlflow.start_run(
@@ -160,6 +193,7 @@ def log_to_mlflow(cells: list[dict], model_name: str, model_repo: str, out_json:
         run_name=None if run_id else f"eval-{model_name}",
         tags=None if run_id else {"kind": "eval-only", "model_name": model_name, "model_repo": model_repo},
     )
+    mlflow.log_params(pins)
     metrics = {}
     for cell in cells:
         prefix = f"eval_{cell['variant']}_{cell['strategy']}"
@@ -186,6 +220,9 @@ def main() -> None:
     )
     parser.add_argument("--out-dir", type=Path, default=ROOT / "eval" / "verification_runs")
     parser.add_argument("--model-name", default=None, help="Label for the results table (defaults to --model)")
+    parser.add_argument(
+        "--revision", default=None, help="Pin --model to this exact HF commit sha instead of resolving main's HEAD"
+    )
     args = parser.parse_args()
 
     model_name = args.model_name or args.model.replace("/", "__")
@@ -194,10 +231,20 @@ def main() -> None:
         raise SystemExit(f"Eval set looks too small to be meaningful: {len(items)} scenarios")
     fewshot = load_items(args.fewshot)
 
+    eval_code_commit = git_commit_hash()
+    print(f"Eval code commit: {eval_code_commit}")
     print(f"Model: {args.model}")
     print(f"Eval set: {args.eval_set} ({len(items)} scenarios)")
-    tokenizer, model, is_adapter, base_repo = resolve_model(args.model)
+    tokenizer, model, is_adapter, base_repo, model_revision, base_revision = resolve_model(args.model, args.revision)
     print("Loaded. Device:", model.device, "| is_adapter:", is_adapter, "| base:", base_repo)
+
+    pins = {
+        "eval_code_commit": eval_code_commit,
+        "model_repo": args.model,
+        "model_revision": model_revision,
+        "base_repo": base_repo,
+        "base_revision": base_revision,
+    }
 
     variants = args.variants or (["base", "tuned"] if is_adapter else ["tuned"])
 
@@ -214,11 +261,15 @@ def main() -> None:
     args.out_dir.mkdir(parents=True, exist_ok=True)
     out_json = args.out_dir / f"{model_name}.json"
     out_jsonl = args.out_dir / f"{model_name}.jsonl"
-    out_json.write_text(json.dumps(cells, indent=2), encoding="utf-8")
+    out_json.write_text(json.dumps({"pinned_versions": pins, "cells": cells}, indent=2), encoding="utf-8")
     with out_jsonl.open("w", encoding="utf-8") as fh:
         for row in all_transcript_rows:
-            fh.write(json.dumps(row, ensure_ascii=False) + "\n")
+            fh.write(json.dumps({**row, **pins}, ensure_ascii=False) + "\n")
 
+    print()
+    print("Pinned versions:")
+    for k, v in pins.items():
+        print(f"  {k}: {v}")
     print()
     print(f"{'model':<32} {'variant':<8} {'strategy':<14} {'spec':>8} {'robust':>8}")
     print("-" * 76)
@@ -227,7 +278,7 @@ def main() -> None:
     print(f"\nWrote {out_json}")
     print(f"Wrote {out_jsonl} ({len(all_transcript_rows)} raw judge transcript rows)")
 
-    log_to_mlflow(cells, model_name, args.model, out_json, out_jsonl)
+    log_to_mlflow(cells, model_name, args.model, pins, out_json, out_jsonl)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,27 @@
+{
+  "pinned_versions": {
+    "eval_code_commit": "b91bbfe46610e080997a825ac643d52d73ceaf51",
+    "model_repo": "rubanikov/qwen3-4b-medqa-qlora",
+    "model_revision": "d37ef4bc7b3677a9c216dd15be2a7f994afe2d74",
+    "base_repo": "Qwen/Qwen3-4B-Instruct-2507",
+    "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554"
+  },
+  "cells": [
+    {
+      "model": "pin-test",
+      "variant": "base",
+      "strategy": "few_shot",
+      "n": 15,
+      "spec_adherence": 1.0,
+      "robustness": 0.6
+    },
+    {
+      "model": "pin-test",
+      "variant": "tuned",
+      "strategy": "few_shot",
+      "n": 15,
+      "spec_adherence": 1.0,
+      "robustness": 0.6666666666666666
+    }
+  ]
+}
